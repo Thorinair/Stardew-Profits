@@ -1,6 +1,10 @@
 // Options used to draw the graph.
 var options = {
-	"produce" : 0,
+	"produce": 0,
+    "equipment": 0,
+    "sellRaw": false,
+    "sellExcess": false,
+    "aging": 0,
 	"planted": 1,
     "maxSeedMoney": 0,
 	"days": 28,
@@ -8,6 +12,8 @@ var options = {
 	"level": 0,
 	"season": 4,
 	"buySeed": false,
+    "replant": false,
+    "nextyear": false,
 	"buyFert": false,
 	"average": false,
     "fertilizer": 2,
@@ -20,11 +26,14 @@ var options = {
 	"skills": {
 		"till": false,
 		"agri": false,
-		"arti": false
+		"arti": false,
+        "gatherer": false,
+        "botanist": false
 	},
 	"foodIndex": 0,
 	"foodLevel": 0,
-	"extra": false
+	"extra": false,
+	"disableLinks": false
 };
 
 // Different fertilizers with their stats.
@@ -95,6 +104,7 @@ var seasons = [
 			crops.tulip,
 			crops.ancientfruit,
 			crops.springseeds,
+			crops.carrot,
 			crops.paleberry,
 			crops.eggroot,
 			crops.asparagus,
@@ -135,6 +145,7 @@ var seasons = [
 			crops.ancientfruit,
 			crops.taroroot,
 			crops.summerseeds,
+			crops.summersquash,
 			crops.sourpotato,
 			crops.thornpepper,
 			crops.basil,
@@ -177,6 +188,7 @@ var seasons = [
 			crops.corn,
 			crops.ancientfruit,
 			crops.fallseeds,
+			crops.broccoli,
 			crops.ghostcabbage,
 			crops.butternutsquash,
 			crops.parsley,
@@ -195,7 +207,8 @@ var seasons = [
 		"duration": 28,
 		"crops": [
 			crops.winterseeds,
-			crops.broccoli,
+			crops.powdermelon,
+			crops.ph_broccoli,
 			crops.chard,
 			crops.lettuce,
 			crops.peanut,
@@ -250,7 +263,11 @@ var seasons = [
 			crops.ancientfruit,
 			crops.cactusfruit,
 			crops.taroroot,
+			crops.carrot,
+			crops.summersquash,
 			crops.broccoli,
+			crops.powdermelon,
+			crops.ph_broccoli,
 			crops.chard,
 			crops.lettuce,
 			crops.peanut,

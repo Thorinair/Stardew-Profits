@@ -4,11 +4,113 @@
 
 // Crop List
 var crops = {
+  "carrot": {
+    "name": "Carrot",
+    "url": "https://stardewvalleywiki.com/Carrot",
+    "img": "carrot.png",
+    "seeds": {
+      "sell": 15,
+      "pierre": 0,
+      "joja": 0,
+      "special": 0,
+      "specialLoc": "Unpurchasable",
+      "specialUrl": "https://stardewvalleywiki.com/Carrot_Seeds"
+    },
+    "growth": {
+      "initial": 3,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 35,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+			"ages": false
+    }
+  },
+  "summersquash": {
+    "name": "Summer Squash",
+    "url": "https://stardewvalleywiki.com/Summer_Squash",
+    "img": "summersquash.png",
+    "seeds": {
+      "sell": 20,
+      "pierre": 0,
+      "joja": 0,
+      "special": 0,
+      "specialLoc": "Unpurchasable",
+      "specialUrl": "https://stardewvalleywiki.com/Summer_Squash_Seeds"
+    },
+    "growth": {
+      "initial": 6,
+      "regrow": 3
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 45,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+			"ages": false
+    }
+  },
+  "broccoli": {
+    "name": "Broccoli",
+    "url": "https://stardewvalleywiki.com/Broccoli",
+    "img": "broccoli.png",
+    "seeds": {
+      "sell": 40,
+      "pierre": 0,
+      "joja": 0,
+      "special": 0,
+      "specialLoc": "Unpurchasable",
+      "specialUrl": "https://stardewvalleywiki.com/Broccoli_Seeds"
+    },
+    "growth": {
+      "initial": 8,
+      "regrow": 4
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 70,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+			"ages": false
+    }
+  },
+  "powdermelon": {
+    "name": "Powdermelon",
+    "url": "https://stardewvalleywiki.com/Powdermelon",
+    "img": "powdermelon.png",
+    "seeds": {
+      "sell": 20,
+      "pierre": 0,
+      "joja": 0,
+      "special": 0,
+      "specialLoc": "Unpurchasable",
+      "specialUrl": "https://stardewvalleywiki.com/Powdermelon_Seeds"
+    },
+    "growth": {
+      "initial": 7,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 60,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+			"ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
+  },
   "amaranth": {
     "name": "Amaranth",
     "url": "http://stardewvalleywiki.com/Amaranth",
     "img": "amaranth.png",
     "seeds": {
+      "sell": 35,
       "pierre": 70,
       "joja": 87,
       "special": 0,
@@ -24,7 +126,8 @@ var crops = {
       "extraPerc": 0,
       "price": 150,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "grape": {
@@ -32,6 +135,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Grape",
     "img": "grape.png",
     "seeds": {
+      "sell": 30,
       "pierre": 60,
       "joja": 75,
       "special": 0,
@@ -43,11 +147,13 @@ var crops = {
       "regrow": 3
     },
     "produce": {
-      "extra": 1,
+      "extra": 0,
       "extraPerc": 0,
       "price": 80,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+			"ages": true,
+      "dehydratorType": "Raisins"
     }
   },
   "hops": {
@@ -55,6 +161,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Hops",
     "img": "hops.png",
     "seeds": {
+      "sell": 30,
       "pierre": 60,
       "joja": 75,
       "special": 0,
@@ -66,12 +173,13 @@ var crops = {
       "regrow": 1
     },
     "produce": {
-      "extra": 1,
+      "extra": 0,
       "extraPerc": 0,
       "price": 25,
       "keg": 300,
       "jarType": "Pickles",
-      "kegType": "Pale Ale"
+      "kegType": "Pale Ale",
+			"ages": true
     }
   },
   "pineapple": {
@@ -79,6 +187,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Pineapple",
     "img": "pineapple.png",
     "seeds": {
+      "sell": 240,
       "pierre": 0,
       "joja": 0,
       "special": 400,
@@ -94,7 +203,9 @@ var crops = {
       "extraPerc": 0,
       "price": 300,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+			"ages": true,
+      "dehydratorType": "Dried Fruit"
     }
   },
   "sweetgemberry": {
@@ -102,6 +213,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Sweet_Gem_Berry",
     "img": "sweetgemberry.png",
     "seeds": {
+      "sell": 200,
       "pierre": 0,
       "joja": 0,
       "special": 1000,
@@ -123,6 +235,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Tea_Leaves",
     "img": "tealeaves.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
       "special": 2500,
@@ -139,7 +252,8 @@ var crops = {
       "price": 50,
       "keg": 100,
       "jarType": "Pickles",
-      "kegType": "Tea"
+      "kegType": "Tea",
+			"ages": false
     }
   },
   "fairyrose": {
@@ -147,6 +261,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Fairy_Rose",
     "img": "fairyrose.png",
     "seeds": {
+      "sell": 100,
       "pierre": 200,
       "joja": 250,
       "special": 0,
@@ -168,6 +283,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Tulip",
     "img": "tulip.png",
     "seeds": {
+      "sell": 10,
       "pierre": 20,
       "joja": 25,
       "special": 0,
@@ -189,6 +305,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Blue_Jazz",
     "img": "bluejazz.png",
     "seeds": {
+      "sell": 15,
       "pierre": 30,
       "joja": 37,
       "special": 0,
@@ -210,6 +327,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Sunflower",
     "img": "sunflower.png",
     "seeds": {
+      "sell": 20,
       "pierre": 200,
       "joja": 125,
       "special": 0,
@@ -231,6 +349,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Coffee_Bean",
     "img": "coffeebean.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
       "special": 2500,
@@ -246,7 +365,8 @@ var crops = {
       "extraPerc": 1,
       "price": 15,
       "keg": 150 / 5,
-      "kegType": "Coffee"
+      "kegType": "Coffee",
+			"ages": false
     }
   },
   "poppy": {
@@ -254,6 +374,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Poppy",
     "img": "poppy.png",
     "seeds": {
+      "sell": 50,
       "pierre": 100,
       "joja": 125,
       "special": 0,
@@ -275,6 +396,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Summer_Spangle",
     "img": "summerspangle.png",
     "seeds": {
+      "sell": 25,
       "pierre": 50,
       "joja": 62,
       "special": 0,
@@ -296,6 +418,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Parsnip",
     "img": "parsnip.png",
     "seeds": {
+      "sell": 10,
       "pierre": 20,
       "joja": 25,
       "special": 0,
@@ -311,7 +434,8 @@ var crops = {
       "extraPerc": 0,
       "price": 35,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "greenbean": {
@@ -319,6 +443,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Green_Bean",
     "img": "greenbean.png",
     "seeds": {
+      "sell": 30,
       "pierre": 60,
       "joja": 75,
       "special": 0,
@@ -330,11 +455,12 @@ var crops = {
       "regrow": 3
     },
     "produce": {
-      "extra": 1,
+      "extra": 0,
       "extraPerc": 0,
       "price": 40,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "cauliflower": {
@@ -342,6 +468,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Cauliflower",
     "img": "cauliflower.png",
     "seeds": {
+      "sell": 40,
       "pierre": 80,
       "joja": 100,
       "special": 0,
@@ -357,7 +484,8 @@ var crops = {
       "extraPerc": 0,
       "price": 175,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "potato": {
@@ -365,6 +493,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Potato",
     "img": "potato.png",
     "seeds": {
+      "sell": 25,
       "pierre": 50,
       "joja": 62,
       "special": 0,
@@ -377,10 +506,11 @@ var crops = {
     },
     "produce": {
       "extra": 1,
-      "extraPerc": 0.2,
+      "extraPerc": 0.25, // technically (0.2^1) + (0.2^2) + (0.2^3) ...
       "price": 80,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "garlic": {
@@ -388,6 +518,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Garlic",
     "img": "garlic.png",
     "seeds": {
+      "sell": 20,
       "pierre": 40,
       "joja": 0,
       "special": 0,
@@ -403,7 +534,8 @@ var crops = {
       "extraPerc": 0,
       "price": 60,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "taroroot": {
@@ -411,6 +543,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Taro_Root",
     "img": "taroroot.png",
     "seeds": {
+      "sell": 20,
       "pierre": 0,
       "joja": 0,
       "special": 24,
@@ -426,7 +559,8 @@ var crops = {
       "extraPerc": 0,
       "price": 100,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "kale": {
@@ -434,6 +568,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Kale",
     "img": "kale.png",
     "seeds": {
+      "sell": 35,
       "pierre": 70,
       "joja": 87,
       "special": 0,
@@ -449,14 +584,16 @@ var crops = {
       "extraPerc": 0,
       "price": 110,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
-  "unmilledrice" : {
+  "unmilledrice": {
     "name": "Unmilled Rice",
     "url": "http://stardewvalleywiki.com/Unmilled_Rice",
     "img": "unmilledrice.png",
     "seeds": {
+      "sell": 20,
       "pierre": 40,
       "joja": 0,
       "special": 1000,
@@ -472,7 +609,9 @@ var crops = {
       "extraPerc": 0.11,
       "price": 30,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false,
+      "millType": "Rice"
     }
   },
   "rhubarb": {
@@ -480,6 +619,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Rhubarb",
     "img": "rhubarb.png",
     "seeds": {
+      "sell": 50,
       "pierre": 0,
       "joja": 0,
       "special": 100,
@@ -495,7 +635,9 @@ var crops = {
       "extraPerc": 0,
       "price": 220,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+			"ages": true,
+      "dehydratorType": "Dried Fruit"
     }
   },
   "melon": {
@@ -503,6 +645,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Melon",
     "img": "melon.png",
     "seeds": {
+      "sell": 40,
       "pierre": 80,
       "joja": 100,
       "special": 0,
@@ -518,7 +661,9 @@ var crops = {
       "extraPerc": 0,
       "price": 250,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+			"ages": true,
+      "dehydratorType": "Dried Fruit"
     }
   },
   "tomato": {
@@ -526,6 +671,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Tomato",
     "img": "tomato.png",
     "seeds": {
+      "sell": 25,
       "pierre": 50,
       "joja": 62,
       "special": 0,
@@ -541,7 +687,8 @@ var crops = {
       "extraPerc": 0.05,
       "price": 60,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "blueberry": {
@@ -549,6 +696,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Blueberry",
     "img": "blueberry.png",
     "seeds": {
+      "sell": 40,
       "pierre": 80,
       "joja": 0,
       "special": 0,
@@ -564,7 +712,9 @@ var crops = {
       "extraPerc": 1,
       "price": 50,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+			"ages": true,
+      "dehydratorType": "Dried Fruit"
     }
   },
   "hotpepper": {
@@ -572,6 +722,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Hot_Pepper",
     "img": "hotpepper.png",
     "seeds": {
+      "sell": 20,
       "pierre": 40,
       "joja": 50,
       "special": 0,
@@ -587,7 +738,9 @@ var crops = {
       "extraPerc": 0.03,
       "price": 40,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+			"ages": true,
+      "dehydratorType": "Dried Fruit"
     }
   },
   "wheat": {
@@ -595,6 +748,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Wheat",
     "img": "wheat.png",
     "seeds": {
+      "sell": 5,
       "pierre": 10,
       "joja": 12,
       "special": 0,
@@ -611,7 +765,9 @@ var crops = {
       "price": 25,
       "keg": 200,
       "jarType": "Pickles",
-      "kegType": "Beer"
+      "kegType": "Beer",
+			"ages": true,
+      "millType": "Wheat Flour"
     }
   },
   "radish": {
@@ -619,6 +775,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Radish",
     "img": "radish.png",
     "seeds": {
+      "sell": 20,
       "pierre": 40,
       "joja": 50,
       "special": 0,
@@ -634,7 +791,8 @@ var crops = {
       "extraPerc": 0,
       "price": 90,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "redcabbage": {
@@ -642,6 +800,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Red_Cabbage",
     "img": "redcabbage.png",
     "seeds": {
+      "sell": 50,
       "pierre": 100,
       "joja": 0,
       "special": 0,
@@ -657,7 +816,8 @@ var crops = {
       "extraPerc": 0,
       "price": 260,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "starfruit": {
@@ -665,6 +825,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Starfruit",
     "img": "starfruit.png",
     "seeds": {
+      "sell": 200,
       "pierre": 0,
       "joja": 0,
       "special": 400,
@@ -680,7 +841,9 @@ var crops = {
       "extraPerc": 0,
       "price": 750,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+			"ages": true,
+      "dehydratorType": "Dried Fruit"
     }
   },
   "corn": {
@@ -688,6 +851,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Corn",
     "img": "corn.png",
     "seeds": {
+      "sell": 75,
       "pierre": 150,
       "joja": 187,
       "special": 0,
@@ -699,11 +863,12 @@ var crops = {
       "regrow": 4
     },
     "produce": {
-      "extra": 1,
+      "extra": 0,
       "extraPerc": 0,
       "price": 50,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "eggplant": {
@@ -711,6 +876,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Eggplant",
     "img": "eggplant.png",
     "seeds": {
+      "sell": 10,
       "pierre": 20,
       "joja": 25,
       "special": 0,
@@ -726,7 +892,8 @@ var crops = {
       "extraPerc": 0.002,
       "price": 60,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "artichoke": {
@@ -734,6 +901,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Artichoke",
     "img": "artichoke.png",
     "seeds": {
+      "sell": 15,
       "pierre": 30,
       "joja": 0,
       "special": 0,
@@ -749,7 +917,8 @@ var crops = {
       "extraPerc": 0,
       "price": 160,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "pumpkin": {
@@ -757,6 +926,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Pumpkin",
     "img": "pumpkin.png",
     "seeds": {
+      "sell": 50,
       "pierre": 100,
       "joja": 125,
       "special": 0,
@@ -772,7 +942,8 @@ var crops = {
       "extraPerc": 0,
       "price": 320,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "bokchoy": {
@@ -780,6 +951,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Bok_Choy",
     "img": "bokchoy.png",
     "seeds": {
+      "sell": 25,
       "pierre": 50,
       "joja": 62,
       "special": 0,
@@ -795,7 +967,8 @@ var crops = {
       "extraPerc": 0,
       "price": 80,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "yam": {
@@ -803,6 +976,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Yam",
     "img": "yam.png",
     "seeds": {
+      "sell": 30,
       "pierre": 60,
       "joja": 75,
       "special": 0,
@@ -818,7 +992,8 @@ var crops = {
       "extraPerc": 0,
       "price": 160,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false
     }
   },
   "cranberries": {
@@ -826,6 +1001,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Cranberries",
     "img": "cranberries.png",
     "seeds": {
+      "sell": 60,
       "pierre": 240,
       "joja": 300,
       "special": 0,
@@ -841,7 +1017,9 @@ var crops = {
       "extraPerc": 1,
       "price": 75,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+			"ages": true,
+      "dehydratorType": "Dried Fruit"
     }
   },
   "beet": {
@@ -849,6 +1027,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Beet",
     "img": "beet.png",
     "seeds": {
+      "sell": 10,
       "pierre": 0,
       "joja": 0,
       "special": 20,
@@ -864,7 +1043,9 @@ var crops = {
       "extraPerc": 0,
       "price": 100,
       "jarType": "Pickles",
-      "kegType": "Juice"
+      "kegType": "Juice",
+			"ages": false,
+      "millType": "Sugar"
     }
   },
   "ancientfruit": {
@@ -872,11 +1053,12 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Ancient_Fruit",
     "img": "ancientfruit.png",
     "seeds": {
+      "sell": 30,
       "pierre": 0,
       "joja": 0,
-      "special": 450,
-      "specialLoc": "Travelling Cart",
-      "specialUrl": "http://stardewvalleywiki.com/Travelling_Cart"
+      "special": 0,
+      "specialLoc": "Unpurchasable",
+      "specialUrl": "https://stardewvalleywiki.com/Ancient_Seeds"
     },
     "growth": {
       "initial": 28,
@@ -887,7 +1069,9 @@ var crops = {
       "extraPerc": 0,
       "price": 550,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+			"ages": true,
+      "dehydratorType": "Dried Fruit"
     }
   },
   "cactusfruit": {
@@ -895,6 +1079,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Cactus_Fruit",
     "img": "cactusfruit.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
       "special": 150,
@@ -910,7 +1095,9 @@ var crops = {
       "extraPerc": 0,
       "price": 75,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+			"ages": true,
+      "dehydratorType": "Dried Fruit"
     }
   },
   "strawberry": {
@@ -918,6 +1105,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Strawberry",
     "img": "strawberry.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
       "special": 100,
@@ -933,7 +1121,9 @@ var crops = {
       "extraPerc": 0.02,
       "price": 120,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+			"ages": true,
+      "dehydratorType": "Dried Fruit"
     }
   },
   "springseeds": {
@@ -941,6 +1131,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Spring_Seeds",
     "img": "springseeds.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
       "special": 1000,
@@ -964,6 +1155,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Summer_Seeds",
     "img": "summerseeds.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
       "special": 1000,
@@ -980,7 +1172,8 @@ var crops = {
       // (Spice Berry + Grape + Sweet Pea) / 3
       "price": (80 + 80 + 50) / 3,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+      "ages": true
     },
     "isWildseed": true
   },
@@ -989,6 +1182,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Fall_Seeds",
     "img": "fallseeds.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
       "special": 1000,
@@ -1005,7 +1199,8 @@ var crops = {
       // (Blackberry + Common Mushroom + Hazelnut + Wild Plum) / 4
       "price": (20 + 40 + 90 + 80) / 4,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+      "ages": true
     },
     "isWildseed": true
   },
@@ -1014,6 +1209,7 @@ var crops = {
     "url": "http://stardewvalleywiki.com/Winter_Seeds",
     "img": "winterseeds.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
       "special": 1000,
@@ -1030,7 +1226,8 @@ var crops = {
       // (Crocus + Crystal Fruit + Snow Yam + Winter Root) / 4
       "price": (60 + 150 + 100 + 70) / 4,
       "jarType": "Jelly",
-      "kegType": "Wine"
+      "kegType": "Wine",
+      "ages": true
     },
     "isWildseed": true
   },
@@ -1218,10 +1415,10 @@ var crops = {
       "kegType": "Juice"
     },
   },
-  "broccoli": {
-    "name": "Broccoli",
+  "ph_broccoli": {
+    "name": "PH Broccoli",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
-    "img": "broccoli.png",
+    "img": "ph_broccoli.png",
     "seeds": {
       "pierre": 0,
       "joja": 0,

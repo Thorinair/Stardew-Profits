@@ -60,7 +60,7 @@ body {
 }
 
 .options table tr td {
-	padding: 4px;
+	padding: 4px 8px 4px 8px;
 	background-color: #222222;
 	border-radius: 4px;
 }
@@ -80,8 +80,29 @@ body {
 }
 
 .options table tr td .subt td {
-    background-color: #181818;
+    background-color: #222222;
     margin: 0px;
+}
+
+.hidden {
+	display: none;
+}
+
+button {
+    padding: 8px 12px 8px 12px;
+    margin-left: 8px;
+    margin-right: 8px;
+    background-color: #111111;
+    border: 1px #111111 solid;
+    border-radius: 8px;
+    color: #eeeeee;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #222222;
+    border: 1px #222222 solid;
 }
 
 #tdhelp {
@@ -96,8 +117,10 @@ body {
 
 #divhelp a {
 	padding: 8px 12px 8px 12px;
+    margin-left: 8px;
+    margin-right: 8px;
 	background-color: #111111;
-	border: 1px #000000 solid;
+	border: 1px #111111 solid;
 	border-radius: 8px;
 	color: #eeeeee;
 	text-decoration: none;
@@ -106,6 +129,8 @@ body {
 #divhelp a:hover {
 	color: #eeeeee;
 	text-decoration: none;
+    background-color: #222222;
+    border: 1px #222222 solid;
 }
 
 #divhelp a:visited {
@@ -120,7 +145,15 @@ input[type=number] {
 	color: #eeeeee;
 	padding: 2px 2px 2px 4px;
 	border-radius: 3px;
-	border-width: 0px;
+    border: 1px solid #111111;
+}
+input[type=number]:hover {
+    background-color: #222222;
+    border-color: #777777;
+}
+input[type=number]:disabled {
+    background-color: #181818;
+    border-color: #181818;
 }
 input[type=number]::-webkit-inner-spin-button,
 input[type=number]::-webkit-outer-spin-button { 
@@ -151,7 +184,7 @@ select {
 	color: #eeeeee;
 	padding: 2px 16px 2px 4px;
 	border-radius: 3px;
-	border-width: 0px;
+    border: 1px solid #111111;
 	width: 100%;
 }
 
@@ -159,13 +192,64 @@ select::-ms-expand {
     display: none;
 }
 
+select:hover {
+    background-color: #222222;
+    border-color: #777777;
+}
+
 select:disabled {
     background: url("../img/drop_dis.png") no-repeat #111111 right;
+    background-color: #181818;
+    border-color: #181818;
 	color: #888888;
 }
 
-input[type=checkbox] { 
+
+td input[type="checkbox"]{
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    border: 1px solid #111111;
+    background: #111111;
+    display: inline-grid;
+    place-content: center;
     cursor: pointer;
+    margin: 0;
+    vertical-align: middle;
+    transition: background .12s ease, border-color .12s ease, box-shadow .12s ease;
+}
+
+td input[type="checkbox"]::before{
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background: #ffffff;
+    transform: scale(0);
+    transition: transform .12s ease;
+}
+
+td input[type="checkbox"]:checked::before{
+    transform: scale(1);
+}
+
+td input[type="checkbox"]:hover{
+    background: #222222;
+    border-color: #777777;
+}
+
+td input[type="checkbox"]:focus-visible{
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255,255,255,.18);
+}
+
+td input[type="checkbox"]:disabled{
+    cursor: not-allowed;
+    background-color: #181818;
+    border-color: #181818;
 }
 
 .tooltipTitle {
@@ -273,7 +357,7 @@ input[type=checkbox] {
 	margin-top: 8px;
 	margin-bottom: 8px;
 	font: 0.875em sans-serif;
-	text-align: justify;
+	text-align: left;
 	color: #eeeeee;
 	background-color: #333333;
 	border-radius: 8px;
@@ -320,4 +404,99 @@ input[type=checkbox] {
 
 .help a:visited {
 	color: #eeeeee;
+}
+
+.changes {
+    margin: auto;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    font: 0.875em sans-serif;
+    text-align: justify;
+    color: #eeeeee;
+    background-color: #333333;
+    border-radius: 8px;
+    padding: 16px;
+    width: 768px;
+    -webkit-filter: drop-shadow(0px 2px 8px rgba(0,0,0,0.75));
+    -ms-filter: "progid:DXImageTransform.Microsoft.Dropshadow(OffX=0, OffY=2, Color='#000')";
+    filter: "progid:DXImageTransform.Microsoft.Dropshadow(OffX=0, OffY=2, Color='#000')";
+}
+
+.changes h1 {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.changes h2 {
+    margin-top: 16px;
+    margin-bottom: 0px;
+}
+
+.changes h2 .date {
+    display: inline;
+    color: #aaaaaa;
+    font-weight: normal;
+    font-size: 0.8em;
+}
+
+.changes a {
+    color: #aaaaaa;
+}
+
+.changes a:hover {
+    color: #aaaaaa;
+}
+
+.changes a:visited {
+    color: #aaaaaa;
+}
+
+.tooltipThCenter {
+	font: 0.875em sans-serif;
+	color: #eeeeee;
+	padding: 1px 4px 0px 4px;
+	margin-bottom: 1px;
+    vertical-align: bottom;
+	border-collapse:collapse;
+
+	/* font-weight:bold; */
+	text-align:center;
+	background-color:#2f2f2f7d;
+	border-color:#0d0d0d;
+	border-style:solid;
+	border-width:3px;
+}
+
+.tooltipTableCenter {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.tooltipTdCell {
+	font: 0.875em sans-serif;
+	color: #eeeeee;
+	padding: 1px 4px 0px 4px;
+	margin-bottom: 1px;
+    vertical-align: bottom;
+	border-collapse:collapse;
+
+	background-color: #2f2f2f7d;
+}
+
+.tooltipBodyTitle {
+	font: 0.875em sans-serif;
+	color: #eeeeee;
+	border-collapse:collapse;
+
+	font-weight:bold;
+	text-align:center;
+	background-color:616361a1;
+	/* border-color:#232423b8; */
+	border-style:solid;
+	border-width:3px;
+
+}
+
+.toolAlignRight{
+	text-align: right;
 }

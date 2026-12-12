@@ -1,0 +1,136 @@
+﻿
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="Content-type" content="text/html; charset=utf-8" />
+		<meta name="description" content="A Stardew Valley crop profits calculator and visualizer." />
+		<title>Stardew Profits - Changes</title>
+		<script src="https://d3js.org/d3.v3.min.js" charset="utf-8"></script>  
+		<link rel="stylesheet" type="text/css" href="style/style.css" />
+		<link rel="shortcut icon" type="image/png" href="img/ancientfruit.png">
+	</head>
+	<body>
+
+		<div class="title">
+		</div>
+
+		<div class="changes">
+			<h1>Change Log</h1>
+            <h2>v1.7.5 <div class="date">(2026-04-15)</div></h2>
+            <ul>
+                <li>Fixed an issue that was causing Speed-Gro fertilizers to round down in wrong direction. <a href="https://github.com/Thorinair/Stardew-Profits/issues/106" target="_blank">[Issue #106]</a></li>
+            </ul>
+            <h2>v1.7.4 <div class="date">(2026-04-08)</div></h2>
+            <ul>
+                <li>Added middle click for opening links in new tab. <a href="https://github.com/Thorinair/Stardew-Profits/pull/104" target="_blank">[Pull Request #104]</a></li>
+            </ul>
+            <h2>v1.7.3 <div class="date">(2026-03-29)</div></h2>
+            <ul>
+                <li>Fixed an issue which prevented aging from changing the value of sold goods. <a href="https://github.com/Thorinair/Stardew-Profits/issues/81" target="_blank">[Issue #81]</a> <a href="https://github.com/Thorinair/Stardew-Profits/pull/82" target="_blank">[Pull Request #82]</a></li>
+                <li>Fixed Powdermelon price. <a href="https://github.com/Thorinair/Stardew-Profits/issues/102" target="_blank">[Issue #102]</a></li>
+            </ul>
+            <h2>v1.7.2 <div class="date">(2026-02-07)</div></h2>
+            <ul>
+                <li>Fixed a critical issue where there was no value shown for crops when switched to Jar produce type.</a></li>
+                <li>Fixed an issue where Hops had their Keg produce calculated as Wine instead of Pale Ale. <a href="https://github.com/Thorinair/Stardew-Profits/issues/98" target="_blank">[Issue #98]</a></li>
+            </ul>
+            <h2>v1.7.1 <div class="date">(2026-02-04)</div></h2>
+            <ul>
+                <li>Applied some proper styling for the whole UI and the Recalculate button.</a></li>
+                <li>Updated the prediction model help text.</a></li>
+                <li>Renamed Number of Crops option to Crop Tiles and updated the help text.</a></li>
+            </ul>
+            <h2>v1.7.0 <div class="date">(2026-02-04)</div></h2>
+            <ul>
+                <li>Implemented doodlebunnyhops's optional prediction model. <a href="https://github.com/Thorinair/Stardew-Profits/pull/80" target="_blank">[Pull Request #80]</a></li>
+                <li>Implemented Mill as a new produce type. <a href="https://github.com/Thorinair/Stardew-Profits/pull/94" target="_blank">[Pull Request #94]</a></li>
+                <li>Lower quality crops are now used for seeds and artisan consumption first. <a href="https://github.com/Thorinair/Stardew-Profits/pull/80" target="_blank">[Pull Request #80]</a></li>
+                <li>Tiller is no longer applied if it was checked and then level was reduced. <a href="https://github.com/Thorinair/Stardew-Profits/pull/80" target="_blank">[Pull Request #80]</a></li>
+                <li>"Planted" has been renamed to "Seeds needed" in the hover menu. <a href="https://github.com/Thorinair/Stardew-Profits/issues/91" target="_blank">[Issue #91]</a></li>
+                <li>Fixed wrong value of keg prices shown. <a href="https://github.com/Thorinair/Stardew-Profits/pull/80" target="_blank">[Pull Request #80]</a></li>
+                <li>Fixed incorrect Jar produce in hover menu. <a href="https://github.com/Thorinair/Stardew-Profits/pull/83" target="_blank">[Pull Request #83]</a></li>
+                <li>Fixed a typo on Help page. <a href="https://github.com/Thorinair/Stardew-Profits/pull/88" target="_blank">[Pull Request #88]</a></li>
+            </ul>
+            <h2>v1.6.11 <div class="date">(2024-06-15)</div></h2>
+            <ul>
+                <li>Fixed an issue where Artisan skill wan't applied for Jars, Casks and Kegs. <a href="https://github.com/Thorinair/Stardew-Profits/issues/77" target="_blank">[Issue #77]</a></li>
+            </ul>
+            <h2>v1.6.10 <div class="date">(2024-06-06)</div></h2>
+            <ul>
+                <li>Added Dehydrator calculations. <a href="https://github.com/Thorinair/Stardew-Profits/pull/69" target="_blank">[Pull Request #69]</a> <a href="https://github.com/Thorinair/Stardew-Profits/pull/73" target="_blank">[Pull Request #73]</a> <a href="https://github.com/Thorinair/Stardew-Profits/pull/74" target="_blank">[Pull Request #74]</a></li>
+                <li>Added an Excess option for Jars and Kegs. When Sell Raw is checked, raw crops will be sold at the normal value price.</li>
+                <li>Varios artisan good options are now fully hidden depending which artisan good is selected. <a href="https://github.com/Thorinair/Stardew-Profits/pull/74" target="_blank">[Pull Request #74]</a></li>
+                <li>Changed the styling of the options menu a bit.</li>
+                <li>Fixed various calculation issues when using Process & Replant.</li>
+            </ul>
+            <h2>v1.6.9 <div class="date">(2024-05-15)</div></h2>
+            <ul>
+                <li>Fixed wrong regrow time for Broccoli. <a href="https://github.com/Thorinair/Stardew-Profits/pull/70" target="_blank">[Pull Request #70]</a></li>
+            </ul>
+            <h2>v1.6.8 <div class="date">(2024-05-08)</div></h2>
+            <ul>
+                <li>Added an option of disabling links to the Official Wiki when pressing on graph. <a href="https://github.com/Thorinair/Stardew-Profits/pull/68" target="_blank">[Pull Request #68]</a></li>
+                <li>Farming and Foraging levels can now be set to 0, and are 0 by default. <a href="https://github.com/Thorinair/Stardew-Profits/pull/68" target="_blank">[Pull Request #68]</a></li>
+            </ul>
+            <h2>v1.6.7 <div class="date">(2024-04-12)</div></h2>
+            <ul>
+                <li>Improved calculations when seeds are reused, especially for plants with multiple produce. <a href="https://github.com/Thorinair/Stardew-Profits/pull/64" target="_blank">[Pull Request #64]</a></li>
+                <li>Fixed replanting calculation for Coffee. <a href="https://github.com/Thorinair/Stardew-Profits/pull/64" target="_blank">[Pull Request #64]</a></li>
+                <li>Fixed an issue with wrong label association in the options. <a href="https://github.com/Thorinair/Stardew-Profits/pull/64" target="_blank">[Pull Request #64]</a></li>
+                <li>Added a toggle whether the crops should be processed into seeds for next year. <a href="https://github.com/Thorinair/Stardew-Profits/pull/65" target="_blank">[Pull Request #65]</a></li>
+            </ul>
+            <h2>v1.6.6 <div class="date">(2024-04-12)</div></h2>
+            <ul>
+                <li>Fixed an issue which caused some Keg values, like Hops, to be incorrect.</li>
+            </ul>
+            <h2>v1.6.5 <div class="date">(2024-04-11)</div></h2>
+            <ul>
+                <li>Fixed an issue which caused Jar values to be incorrect and to appear like Keg values.</li>
+                <li>Fixed issues in some Keg price calculations.</li>
+            </ul>
+            <h2>v1.6.4 <div class="date">(2024-04-03)</div></h2>
+            <ul>
+                <li>Fixed an issue which prevented some of the new 1.6 crops from appearing in the graph.</li>
+                <li>Update seed sell prices of new crops.</li>
+            </ul>
+            <h2>v1.6.3 <div class="date">(2024-03-30)</div></h2>
+            <ul>
+                <li>Fixed an issue where Pay For Seeds would keep calculating seed costs for replants even when Process & Replant was enabled.</li>
+            </ul>
+            <h2>v1.6.2 <div class="date">(2024-03-30)</div></h2>
+            <ul>
+                <li>Implemented a Process & Replant option. Enabling this option reuses half of the harvested seeds for replanting on crops which don't have a regrow time. Also forces an even number of crops.</li>
+                <li>Changes and improvements to the profit calculation formula.</li>
+                <li>Fixed an issue which would prevent prices from updating when day count was changed.</li>
+                <li>Fixed an issue which would cause values to not update when changing Foraging skill level.</li>
+            </ul>
+            <h2>v1.6.1 <div class="date">(2024-03-29)</div></h2>
+            <ul>
+                <li>Added a toggle for selling Raw crops when there is no available artisan good.</li>
+                <li>Changed the order of some options to make them more compact and logical.</li>
+                <li>Changed some option names and did proper capitalization</li>
+                <li>Changes to the Help page and README, write better descriptions.</li>
+            </ul>
+			<h2>v1.6.0 <div class="date">(2024-03-29)</div></h2>
+            <ul>
+                <li>Added Stardew Valley v1.6 seeds and crops. <a href="https://github.com/Thorinair/Stardew-Profits/pull/58" target="_blank">[Pull Request #58]</a></li>
+                <li>Added Return On Investment (ROI) calculations. <a href="https://github.com/Thorinair/Stardew-Profits/pull/54" target="_blank">[Pull Request #54]</a></li>
+                <li>Update Potato value to be more accurate. <a href="https://github.com/Thorinair/Stardew-Profits/pull/55" target="_blank">[Pull Request #55]</a></li>
+                <li>Added the Equipment value, which designates how many Jars or Kegs you will use. <a href="https://github.com/Thorinair/Stardew-Profits/issues/33" target="_blank">[Issue #33]</a></li>
+                <li>Added the Aging option which is available only for the Keg produce type. <a href="https://github.com/Thorinair/Stardew-Profits/issues/52" target="_blank">[Issue #52]</a></li>
+                <li>Added Seeds as one of the produce types. This can be used when selling Seed Maker produce. <a href="https://github.com/Thorinair/Stardew-Profits/issues/21" target="_blank">[Issue #21]</a></li>
+                <li>Made Ancient Fruit seeds unpurchasable. <a href="https://github.com/Thorinair/Stardew-Profits/issues/60" target="_blank">[Issue #60]</a></li>
+                <li>Fixed an issue where fertilizer-modified growth time wasn't updated on tooltip. <a href="https://github.com/Thorinair/Stardew-Profits/issues/39" target="_blank">[Issue #39]</a></li>
+                <li>Added a proper Change Log page. Changes will be listed here from now on for clarity.</li>
+            </ul>
+			<br />
+			<div id="divhelp"><a href="index.html">Back</a></div>
+		</div>
+
+		<div class="footer">
+            <p><a href="http://stardewvalley.net/" target="_blank">Stardew Valley v1.6.15</a> &copy; <a href="https://twitter.com/ConcernedApe" target="_blank">ConcernedApe</a> | Website designed by <a href="https://twitter.com/thorinair_music" target="_blank">Thorinair</a> | <a href="https://github.com/Thorinair/Stardew-Profits" target="_blank">Stardew Profits v1.7.5</a></p>
+		</div>
+
+		<script src="js/time.js"> </script>
+	</body>
+</html>
