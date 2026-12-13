@@ -84,6 +84,37 @@ body {
     margin: 0px;
 }
 
+.mods {
+	align-items: center;
+}
+
+.modsTitle {
+	padding: 0 8px;
+}
+
+.modsButtons {
+	flex-shrink: 0;
+}
+
+#mod_toggles {
+	display: grid;
+	grid-template-columns: repeat(3, auto);
+	gap: 4px;
+	flex-grow: 1;
+}
+
+#mod_toggles label {
+	padding: 4px 8px;
+	background-color: #222222;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+#mod_toggles label span {
+	margin-left: 6px;
+	vertical-align: middle;
+}
+
 .hidden {
 	display: none;
 }
@@ -205,7 +236,8 @@ select:disabled {
 }
 
 
-td input[type="checkbox"]{
+td input[type="checkbox"],
+#mod_toggles input[type="checkbox"]{
     appearance: none;
     -webkit-appearance: none;
     -moz-appearance: none;
@@ -222,7 +254,8 @@ td input[type="checkbox"]{
     transition: background .12s ease, border-color .12s ease, box-shadow .12s ease;
 }
 
-td input[type="checkbox"]::before{
+td input[type="checkbox"]::before,
+#mod_toggles input[type="checkbox"]::before{
     content: "";
     width: 8px;
     height: 8px;
@@ -232,21 +265,25 @@ td input[type="checkbox"]::before{
     transition: transform .12s ease;
 }
 
-td input[type="checkbox"]:checked::before{
+td input[type="checkbox"]:checked::before,
+#mod_toggles input[type="checkbox"]:checked::before{
     transform: scale(1);
 }
 
-td input[type="checkbox"]:hover{
+td input[type="checkbox"]:hover,
+#mod_toggles input[type="checkbox"]:hover{
     background: #222222;
     border-color: #777777;
 }
 
-td input[type="checkbox"]:focus-visible{
+td input[type="checkbox"]:focus-visible,
+#mod_toggles input[type="checkbox"]:focus-visible{
     outline: none;
     box-shadow: 0 0 0 2px rgba(255,255,255,.18);
 }
 
-td input[type="checkbox"]:disabled{
+td input[type="checkbox"]:disabled,
+#mod_toggles input[type="checkbox"]:disabled{
     cursor: not-allowed;
     background-color: #181818;
     border-color: #181818;

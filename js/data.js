@@ -23,6 +23,16 @@ var options = {
 		"joja": true,
 		"special": true
 	},
+	"mods": {
+		"sve": true,
+		"eastscarp": true,
+		"sunberry": true,
+		"sns": true,
+		"elidylan": true,
+		"lunna": true,
+		"plentiful": true,
+		"cooking": true
+	},
 	"skills": {
 		"till": false,
 		"agri": false,
@@ -35,6 +45,19 @@ var options = {
 	"extra": false,
 	"disableLinks": false
 };
+
+// Supported mods, in the order their toggles are shown. A crop belongs to the mod whose key is
+// in its "mod" field. Keys may only contain letters, as they are also used in the saved URL.
+var mods = [
+	{ "key": "sve", "name": "Stardew Valley Expanded" },
+	{ "key": "eastscarp", "name": "East Scarp" },
+	{ "key": "sunberry", "name": "Sunberry Village" },
+	{ "key": "sns", "name": "Sword & Sorcery" },
+	{ "key": "elidylan", "name": "Eli & Dylan" },
+	{ "key": "lunna", "name": "Lunna - Astray in Stardew Valley" },
+	{ "key": "plentiful", "name": "Plentiful Harvest" },
+	{ "key": "cooking", "name": "Love of Cooking" }
+];
 
 // Different fertilizers with their stats.
 var fertilizers = [
@@ -133,7 +156,13 @@ var seasons = [
 			crops.buttertuff,
 			crops.yohofruit,
 			crops.deepcavefruit,
-			crops.firepepper
+			crops.firepepper,
+			crops.ancientepiphyticfern,
+			crops.ancientwildfairyrose,
+			crops.ancientelderberry,
+			crops.ancientgiantappleberry,
+			crops.pixiebloom,
+			crops.bluffshroom
 		]
 	},
 	{
@@ -188,7 +217,14 @@ var seasons = [
 			crops.zinfazu,
 			crops.yohofruit,
 			crops.deepcavefruit,
-			crops.buttonberry
+			crops.ancientamaranth,
+			crops.ancientepiphyticfern,
+			crops.ancientwildfairyrose,
+			crops.ancientelderberry,
+			crops.ancientgiantappleberry,
+			crops.ancientsweettealeaves,
+			crops.dragoneye,
+			crops.pixiebloom
 		]
 	},
 	{
@@ -238,7 +274,16 @@ var seasons = [
 			crops.deepcavefruit,
 			crops.chocofruit,
 			crops.caveflower,
-			crops.giggleficusroot
+			crops.giggleficusroot,
+			crops.ancientamaranth,
+			crops.glowingpolyporemushrooms,
+			crops.ancientwildfairyrose,
+			crops.ancientbottlegourd,
+			crops.ancientgiantappleberry,
+			crops.ancientazuredetura,
+			crops.mandrakeroot,
+			crops.sanguineheart,
+			crops.beholderfruit
 		]
 	},
 	{
@@ -263,7 +308,12 @@ var seasons = [
 			crops.deepcavefruit,
 			crops.chocofruit,
 			crops.caveflower,
-			crops.giggleficusroot
+			crops.giggleficusroot,
+			crops.glowingpolyporemushrooms,
+			crops.ancientazuredetura,
+			crops.ancientsweettealeaves,
+			crops.crystallinelily,
+			crops.bluffshroom
 		]
 	},
 	{
@@ -388,7 +438,22 @@ var seasons = [
 			crops.chocofruit,
 			crops.caveflower,
 			crops.giggleficusroot,
-			crops.buttonberry
+			crops.ancientamaranth,
+			crops.ancientepiphyticfern,
+			crops.glowingpolyporemushrooms,
+			crops.ancientwildfairyrose,
+			crops.ancientelderberry,
+			crops.ancientbottlegourd,
+			crops.ancientgiantappleberry,
+			crops.ancientazuredetura,
+			crops.ancientsweettealeaves,
+			crops.mandrakeroot,
+			crops.sanguineheart,
+			crops.beholderfruit,
+			crops.dragoneye,
+			crops.crystallinelily,
+			crops.pixiebloom,
+			crops.bluffshroom
 		]
 	}
 ];

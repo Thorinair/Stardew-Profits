@@ -113,6 +113,7 @@ var crops = {
       "sell": 35,
       "pierre": 70,
       "joja": 87,
+      "jojaSve": 63,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -138,6 +139,7 @@ var crops = {
       "sell": 30,
       "pierre": 60,
       "joja": 75,
+      "jojaSve": 54,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -164,6 +166,7 @@ var crops = {
       "sell": 30,
       "pierre": 60,
       "joja": 75,
+      "jojaSve": 54,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -264,6 +267,7 @@ var crops = {
       "sell": 100,
       "pierre": 200,
       "joja": 250,
+      "jojaSve": 180,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -286,6 +290,7 @@ var crops = {
       "sell": 10,
       "pierre": 20,
       "joja": 25,
+      "jojaSve": 18,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -308,6 +313,7 @@ var crops = {
       "sell": 15,
       "pierre": 30,
       "joja": 37,
+      "jojaSve": 27,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -330,6 +336,7 @@ var crops = {
       "sell": 20,
       "pierre": 200,
       "joja": 125,
+      "jojaSve": 180,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -377,6 +384,7 @@ var crops = {
       "sell": 50,
       "pierre": 100,
       "joja": 125,
+      "jojaSve": 90,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -399,6 +407,7 @@ var crops = {
       "sell": 25,
       "pierre": 50,
       "joja": 62,
+      "jojaSve": 45,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -421,6 +430,7 @@ var crops = {
       "sell": 10,
       "pierre": 20,
       "joja": 25,
+      "jojaSve": 18,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -446,6 +456,7 @@ var crops = {
       "sell": 30,
       "pierre": 60,
       "joja": 75,
+      "jojaSve": 54,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -471,6 +482,7 @@ var crops = {
       "sell": 40,
       "pierre": 80,
       "joja": 100,
+      "jojaSve": 72,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -496,6 +508,7 @@ var crops = {
       "sell": 25,
       "pierre": 50,
       "joja": 62,
+      "jojaSve": 45,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -571,6 +584,7 @@ var crops = {
       "sell": 35,
       "pierre": 70,
       "joja": 87,
+      "jojaSve": 63,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -648,6 +662,7 @@ var crops = {
       "sell": 40,
       "pierre": 80,
       "joja": 100,
+      "jojaSve": 72,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -674,6 +689,7 @@ var crops = {
       "sell": 25,
       "pierre": 50,
       "joja": 62,
+      "jojaSve": 45,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -699,6 +715,7 @@ var crops = {
       "sell": 40,
       "pierre": 80,
       "joja": 0,
+      "jojaSve": 72,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -725,6 +742,7 @@ var crops = {
       "sell": 20,
       "pierre": 40,
       "joja": 50,
+      "jojaSve": 36,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -751,6 +769,7 @@ var crops = {
       "sell": 5,
       "pierre": 10,
       "joja": 12,
+      "jojaSve": 9,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -778,6 +797,7 @@ var crops = {
       "sell": 20,
       "pierre": 40,
       "joja": 50,
+      "jojaSve": 36,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -854,6 +874,7 @@ var crops = {
       "sell": 75,
       "pierre": 150,
       "joja": 187,
+      "jojaSve": 135,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -879,6 +900,7 @@ var crops = {
       "sell": 10,
       "pierre": 20,
       "joja": 25,
+      "jojaSve": 18,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -929,6 +951,7 @@ var crops = {
       "sell": 50,
       "pierre": 100,
       "joja": 125,
+      "jojaSve": 90,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -954,6 +977,7 @@ var crops = {
       "sell": 25,
       "pierre": 50,
       "joja": 62,
+      "jojaSve": 45,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -979,6 +1003,7 @@ var crops = {
       "sell": 30,
       "pierre": 60,
       "joja": 75,
+      "jojaSve": 54,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -1004,6 +1029,7 @@ var crops = {
       "sell": 60,
       "pierre": 240,
       "joja": 300,
+      "jojaSve": 108,
       "special": 0,
       "specialLoc": "",
       "specialUrl": ""
@@ -1235,6 +1261,7 @@ var crops = {
     "name": "Pale Berry",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6626",
     "img": "paleberry.png",
+    "mod": "lunna",
     "seeds": {
       "sell": 110,
       "pierre": 0,
@@ -1261,6 +1288,7 @@ var crops = {
     "name": "Eggroot",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6626",
     "img": "eggroot.png",
+    "mod": "lunna",
     "seeds": {
       "sell": 180,
       "pierre": 0,
@@ -1286,6 +1314,7 @@ var crops = {
     "name": "Sour Potato",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6626",
     "img": "sourpotato.png",
+    "mod": "lunna",
     "seeds": {
       "sell": 70,
       "pierre": 0,
@@ -1311,6 +1340,7 @@ var crops = {
     "name": "Thorn Pepper",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6626",
     "img": "thornpepper.png",
+    "mod": "lunna",
     "seeds": {
       "sell": 100,
       "pierre": 0,
@@ -1337,6 +1367,7 @@ var crops = {
     "name": "Ghost Cabbage",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6626",
     "img": "ghostcabbage.png",
+    "mod": "lunna",
     "seeds": {
       "sell": 100,
       "pierre": 0,
@@ -1362,6 +1393,7 @@ var crops = {
     "name": "Asparagus",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "asparagus.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 45,
       "pierre": 0,
@@ -1387,6 +1419,7 @@ var crops = {
     "name": "Basil",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "basil.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 5,
       "pierre": 0,
@@ -1412,6 +1445,7 @@ var crops = {
     "name": "Bell Pepper",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "bellpepper.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 45,
       "pierre": 0,
@@ -1437,6 +1471,7 @@ var crops = {
     "name": "PH Broccoli",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "ph_broccoli.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 70,
       "pierre": 0,
@@ -1462,6 +1497,7 @@ var crops = {
     "name": "Butternut Squash",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "butternutsquash.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 90,
       "pierre": 0,
@@ -1487,6 +1523,7 @@ var crops = {
     "name": "PH Carrot",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "ph_carrot.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 25,
       "pierre": 0,
@@ -1512,6 +1549,7 @@ var crops = {
     "name": "Chard",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "chard.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 70,
       "pierre": 0,
@@ -1537,6 +1575,7 @@ var crops = {
     "name": "Cucumber",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "cucumber.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 90,
       "pierre": 0,
@@ -1562,6 +1601,7 @@ var crops = {
     "name": "Currant",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "currant.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 45,
       "pierre": 0,
@@ -1588,6 +1628,7 @@ var crops = {
     "name": "Dragon Fruit",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "dragonfruit.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 200,
       "pierre": 0,
@@ -1615,6 +1656,7 @@ var crops = {
     "name": "Elderberry",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "elderberry.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 35,
       "pierre": 0,
@@ -1641,6 +1683,7 @@ var crops = {
     "name": "Field Pea",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "fieldpea.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 50,
       "pierre": 0,
@@ -1667,6 +1710,7 @@ var crops = {
     "name": "Huckleberry",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "huckleberry.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 150,
       "pierre": 0,
@@ -1694,6 +1738,7 @@ var crops = {
     "name": "Lentil",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "lentil.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 34,
       "pierre": 0,
@@ -1719,6 +1764,7 @@ var crops = {
     "name": "Lettuce",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "lettuce.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 80,
       "pierre": 0,
@@ -1744,6 +1790,7 @@ var crops = {
     "name": "PH Onion",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "ph_onion.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 40,
       "pierre": 0,
@@ -1769,6 +1816,7 @@ var crops = {
     "name": "Parsley",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "parsley.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 8,
       "pierre": 0,
@@ -1794,6 +1842,7 @@ var crops = {
     "name": "Peanut",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "peanut.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 75,
       "pierre": 0,
@@ -1817,6 +1866,7 @@ var crops = {
     "name": "Quince",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "quince.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 80,
       "pierre": 0,
@@ -1844,6 +1894,7 @@ var crops = {
     "name": "Raspberry",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "raspberry.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 40,
       "pierre": 0,
@@ -1871,6 +1922,7 @@ var crops = {
     "name": "Silver Gourd",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "silvergourd.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 92,
       "pierre": 0,
@@ -1896,6 +1948,7 @@ var crops = {
     "name": "Soy",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "soy.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 64,
       "pierre": 0,
@@ -1922,6 +1975,7 @@ var crops = {
     "name": "Sweet Potato",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "sweetpotato.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 20,
       "pierre": 0,
@@ -1948,6 +2002,7 @@ var crops = {
     "name": "Watermelon",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "watermelon.png",
+    "mod": "plentiful",
     "seeds": {
       "sell": 95,
       "pierre": 0,
@@ -1974,6 +2029,7 @@ var crops = {
     "name": "LoC Carrot",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6830",
     "img": "loc_carrot.png",
+    "mod": "cooking",
     "seeds": {
       "sell": 25,
       "pierre": 0,
@@ -1999,6 +2055,7 @@ var crops = {
     "name": "LoC Onion",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6830",
     "img": "loc_onion.png",
+    "mod": "cooking",
     "seeds": {
       "sell": 45,
       "pierre": 0,
@@ -2024,6 +2081,7 @@ var crops = {
     "name": "Cabbage",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6830",
     "img": "cabbage.png",
+    "mod": "cooking",
     "seeds": {
       "sell": 80,
       "pierre": 0,
@@ -2049,6 +2107,7 @@ var crops = {
     "name": "Void Root",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Void_Root",
     "img": "voidroot.png",
+    "mod": "sve",
     "seeds": {
       "sell": 0,
       "pierre": 0,
@@ -2074,6 +2133,7 @@ var crops = {
     "name": "Monster Mushroom",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Monster_Mushroom",
     "img": "monstermushroom.png",
+    "mod": "sve",
     "seeds": {
       "sell": 0,
       "pierre": 0,
@@ -2099,6 +2159,7 @@ var crops = {
     "name": "Monster Fruit",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Monster_Fruit",
     "img": "monsterfruit.png",
+    "mod": "sve",
     "seeds": {
       "sell": 0,
       "pierre": 0,
@@ -2125,6 +2186,7 @@ var crops = {
     "name": "Ancient Fiber",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Ancient_Fiber",
     "img": "ancientfiber.png",
+    "mod": "sve",
     "seeds": {
       "sell": 0,
       "pierre": 0,
@@ -2150,6 +2212,7 @@ var crops = {
     "name": "Slime Berry",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Slime_Berry",
     "img": "slimeberry.png",
+    "mod": "sve",
     "seeds": {
       "sell": 0,
       "pierre": 0,
@@ -2176,6 +2239,7 @@ var crops = {
     "name": "Salal Berry",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Salal_Berry",
     "img": "salalberry.png",
+    "mod": "sve",
     "seeds": {
       "sell": 0,
       "pierre": 0,
@@ -2202,6 +2266,7 @@ var crops = {
     "name": "Joja Veggie",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Joja_Veggie",
     "img": "jojaveggie.png",
+    "mod": "sve",
     "seeds": {
       "sell": 200,
       "pierre": 0,
@@ -2227,6 +2292,7 @@ var crops = {
     "name": "Joja Berry",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Joja_Berry",
     "img": "jojaberry.png",
+    "mod": "sve",
     "seeds": {
       "sell": 1000,
       "pierre": 0,
@@ -2253,6 +2319,7 @@ var crops = {
     "name": "Bird of Paradise",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "birdofparadise.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 125,
       "pierre": 0,
@@ -2275,6 +2342,7 @@ var crops = {
     "name": "Serruria",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "serruria.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 125,
       "pierre": 0,
@@ -2297,6 +2365,7 @@ var crops = {
     "name": "Moonflower",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "moonflower.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 125,
       "pierre": 0,
@@ -2319,6 +2388,7 @@ var crops = {
     "name": "Azure Chrysanthemum",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "azurechrysanthemum.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 125,
       "pierre": 0,
@@ -2341,6 +2411,7 @@ var crops = {
     "name": "Arfaj",
     "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
     "img": "arfaj.png",
+    "mod": "sunberry",
     "seeds": {
       "sell": 50,
       "pierre": 0,
@@ -2363,6 +2434,7 @@ var crops = {
     "name": "Coffee Blossom",
     "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
     "img": "coffeeblossom.png",
+    "mod": "sunberry",
     "seeds": {
       "sell": 20,
       "pierre": 0,
@@ -2385,6 +2457,7 @@ var crops = {
     "name": "Hyacinth",
     "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
     "img": "hyacinth.png",
+    "mod": "sunberry",
     "seeds": {
       "sell": 30,
       "pierre": 0,
@@ -2407,6 +2480,7 @@ var crops = {
     "name": "Speedwell",
     "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
     "img": "speedwell.png",
+    "mod": "sunberry",
     "seeds": {
       "sell": 30,
       "pierre": 0,
@@ -2429,6 +2503,7 @@ var crops = {
     "name": "Calla Lilies",
     "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
     "img": "callalilies.png",
+    "mod": "sunberry",
     "seeds": {
       "sell": 20,
       "pierre": 0,
@@ -2451,6 +2526,7 @@ var crops = {
     "name": "Sunberries",
     "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
     "img": "sunberries.png",
+    "mod": "sunberry",
     "seeds": {
       "sell": 60,
       "pierre": 0,
@@ -2477,6 +2553,7 @@ var crops = {
     "name": "Royal Anemone",
     "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
     "img": "royalanemone.png",
+    "mod": "sunberry",
     "seeds": {
       "sell": 40,
       "pierre": 0,
@@ -2499,6 +2576,7 @@ var crops = {
     "name": "Wild Mustard",
     "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
     "img": "wildmustard.png",
+    "mod": "sunberry",
     "seeds": {
       "sell": 40,
       "pierre": 0,
@@ -2521,6 +2599,7 @@ var crops = {
     "name": "Cyclamen",
     "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
     "img": "cyclamen.png",
+    "mod": "sunberry",
     "seeds": {
       "sell": 30,
       "pierre": 0,
@@ -2543,6 +2622,7 @@ var crops = {
     "name": "Lunar Bean",
     "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
     "img": "lunarbean.png",
+    "mod": "sunberry",
     "seeds": {
       "sell": 80,
       "pierre": 0,
@@ -2568,6 +2648,7 @@ var crops = {
     "name": "Golden Sunberry",
     "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
     "img": "goldensunberry.png",
+    "mod": "sunberry",
     "seeds": {
       "sell": 150,
       "pierre": 0,
@@ -2595,6 +2676,7 @@ var crops = {
     "name": "SVE Cucumber",
     "url": "https://www.nexusmods.com/stardewvalley/mods/3753",
     "img": "sve_cucumber.png",
+    "mod": "sve",
     "seeds": {
       "sell": 75,
       "pierre": 75,
@@ -2620,6 +2702,7 @@ var crops = {
     "name": "SVE Butternut Squash",
     "url": "https://www.nexusmods.com/stardewvalley/mods/3753",
     "img": "sve_butternutsquash.png",
+    "mod": "sve",
     "seeds": {
       "sell": 30,
       "pierre": 30,
@@ -2645,6 +2728,7 @@ var crops = {
     "name": "SVE Sweet Potato",
     "url": "https://www.nexusmods.com/stardewvalley/mods/3753",
     "img": "sve_sweetpotato.png",
+    "mod": "sve",
     "seeds": {
       "sell": 45,
       "pierre": 45,
@@ -2670,6 +2754,7 @@ var crops = {
     "name": "Gold Carrot",
     "url": "https://www.nexusmods.com/stardewvalley/mods/3753",
     "img": "goldcarrot.png",
+    "mod": "sve",
     "seeds": {
       "sell": 300,
       "pierre": 0,
@@ -2695,6 +2780,7 @@ var crops = {
     "name": "Puckerwort",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "puckerwort.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 20,
       "pierre": 0,
@@ -2721,6 +2807,7 @@ var crops = {
     "name": "Biteback Melon",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "bitebackmelon.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 70,
       "pierre": 0,
@@ -2748,6 +2835,7 @@ var crops = {
     "name": "Cuccaroot",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "cuccaroot.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 30,
       "pierre": 0,
@@ -2774,6 +2862,7 @@ var crops = {
     "name": "Frost Berry",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "frostberry.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 75,
       "pierre": 0,
@@ -2801,6 +2890,7 @@ var crops = {
     "name": "ButterTuff",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "buttertuff.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 40,
       "pierre": 0,
@@ -2827,6 +2917,7 @@ var crops = {
     "name": "Fairy Cap",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "fairycap.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 60,
       "pierre": 0,
@@ -2854,6 +2945,7 @@ var crops = {
     "name": "Paneeki",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "paneeki.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 100,
       "pierre": 0,
@@ -2880,6 +2972,7 @@ var crops = {
     "name": "Zinfazu",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "zinfazu.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 200,
       "pierre": 0,
@@ -2907,6 +3000,7 @@ var crops = {
     "name": "Yoho Fruit",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "yohofruit.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 20,
       "pierre": 0,
@@ -2934,6 +3028,7 @@ var crops = {
     "name": "Deep Cave Fruit",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "deepcavefruit.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 100,
       "pierre": 0,
@@ -2961,6 +3056,7 @@ var crops = {
     "name": "Fire Pepper",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "firepepper.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 175,
       "pierre": 0,
@@ -2987,6 +3083,7 @@ var crops = {
     "name": "Chocofruit",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "chocofruit.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 50,
       "pierre": 0,
@@ -3014,6 +3111,7 @@ var crops = {
     "name": "Cave Flower",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "caveflower.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 80,
       "pierre": 0,
@@ -3037,6 +3135,7 @@ var crops = {
     "name": "Giggle Ficus Root",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "giggleficusroot.png",
+    "mod": "eastscarp",
     "seeds": {
       "sell": 80,
       "pierre": 0,
@@ -3059,30 +3158,411 @@ var crops = {
       "extraPerLevel": 0.2
     }
   },
-  "buttonberry": {
-    "name": "Buttonberry",
-    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
-    "img": "buttonberry.png",
+  "ancientamaranth": {
+    "name": "Ancient Amaranth",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/12369",
+    "img": "ancientamaranth.png",
+    "mod": "sns",
     "seeds": {
-      "sell": 60,
+      "sell": 2,
       "pierre": 0,
       "joja": 0,
-      "special": 0,
-      "specialLoc": "Source unknown",
-      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+      "special": 2,
+      "specialLoc": "Hector's Shop, Violet Moon Faire",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/12369"
     },
     "growth": {
-      "initial": 8,
+      "initial": 7,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 1,
+      "extraPerc": 0.53,
+      "price": 160,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false
+    }
+  },
+  "ancientepiphyticfern": {
+    "name": "Ancient Epiphytic Fern",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/12369",
+    "img": "ancientepiphyticfern.png",
+    "mod": "sns",
+    "seeds": {
+      "sell": 2,
+      "pierre": 0,
+      "joja": 0,
+      "special": 2,
+      "specialLoc": "Hector's Shop, Violet Moon Faire",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/12369"
+    },
+    "growth": {
+      "initial": 14,
+      "regrow": 3
+    },
+    "produce": {
+      "extra": 1,
+      "extraPerc": 0.03,
+      "price": 300,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false
+    }
+  },
+  "glowingpolyporemushrooms": {
+    "name": "Ancient Polypore Mushroom",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/12369",
+    "img": "glowingpolyporemushrooms.png",
+    "mod": "sns",
+    "seeds": {
+      "sell": 2,
+      "pierre": 0,
+      "joja": 0,
+      "special": 2,
+      "specialLoc": "Hector's Shop, Violet Moon Faire",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/12369"
+    },
+    "growth": {
+      "initial": 28,
+      "regrow": 3
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 300,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false
+    }
+  },
+  "ancientwildfairyrose": {
+    "name": "Ancient Wild Fairy Rose",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/12369",
+    "img": "ancientwildfairyrose.png",
+    "mod": "sns",
+    "seeds": {
+      "sell": 2,
+      "pierre": 0,
+      "joja": 0,
+      "special": 2,
+      "specialLoc": "Hector's Shop, Violet Moon Faire",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/12369"
+    },
+    "growth": {
+      "initial": 28,
       "regrow": 3
     },
     "produce": {
       "extra": 2,
-      "extraPerc": 0.56,
-      "price": 50,
+      "extraPerc": 0.5,
+      "price": 345
+    }
+  },
+  "ancientelderberry": {
+    "name": "Ancient Elderberry",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/12369",
+    "img": "ancientelderberry.png",
+    "mod": "sns",
+    "seeds": {
+      "sell": 2,
+      "pierre": 0,
+      "joja": 0,
+      "special": 2,
+      "specialLoc": "Hector's Shop, Violet Moon Faire",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/12369"
+    },
+    "growth": {
+      "initial": 10,
+      "regrow": 3
+    },
+    "produce": {
+      "extra": 2,
+      "extraPerc": 0.52,
+      "price": 110,
       "jarType": "Jelly",
       "kegType": "Wine",
       "ages": true,
-      "dehydratorType": "Dried Fruit",
+      "dehydratorType": "Dried Fruit"
+    }
+  },
+  "ancientbottlegourd": {
+    "name": "Ancient Bottle Gourd",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/12369",
+    "img": "ancientbottlegourd.png",
+    "mod": "sns",
+    "seeds": {
+      "sell": 2,
+      "pierre": 0,
+      "joja": 0,
+      "special": 2,
+      "specialLoc": "Hector's Shop, Violet Moon Faire",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/12369"
+    },
+    "growth": {
+      "initial": 12,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 1,
+      "extraPerc": 0.53,
+      "price": 220,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false
+    }
+  },
+  "ancientgiantappleberry": {
+    "name": "Ancient Giant Appleberry",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/12369",
+    "img": "ancientgiantappleberry.png",
+    "mod": "sns",
+    "seeds": {
+      "sell": 2,
+      "pierre": 0,
+      "joja": 0,
+      "special": 2,
+      "specialLoc": "Hector's Shop, Violet Moon Faire",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/12369"
+    },
+    "growth": {
+      "initial": 10,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 1,
+      "extraPerc": 0.53,
+      "price": 275,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
+  },
+  "ancientazuredetura": {
+    "name": "Ancient Azure Detura Flower",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/12369",
+    "img": "ancientazuredetura.png",
+    "mod": "sns",
+    "seeds": {
+      "sell": 2,
+      "pierre": 0,
+      "joja": 0,
+      "special": 2,
+      "specialLoc": "Hector's Shop, Violet Moon Faire",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/12369"
+    },
+    "growth": {
+      "initial": 8,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 1,
+      "extraPerc": 0.5,
+      "price": 160
+    }
+  },
+  "ancientsweettealeaves": {
+    "name": "Ancient Sweet Tea Leaves",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/12369",
+    "img": "ancientsweettealeaves.png",
+    "mod": "sns",
+    "seeds": {
+      "sell": 2,
+      "pierre": 0,
+      "joja": 0,
+      "special": 2,
+      "specialLoc": "Hector's Shop, Violet Moon Faire",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/12369"
+    },
+    "growth": {
+      "initial": 13,
+      "regrow": 4
+    },
+    "produce": {
+      "extra": 2,
+      "extraPerc": 0.5,
+      "price": 350
+    }
+  },
+  "mandrakeroot": {
+    "name": "Mandrake Root",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/13883",
+    "img": "mandrakeroot.png",
+    "mod": "elidylan",
+    "seeds": {
+      "sell": 30,
+      "pierre": 0,
+      "joja": 0,
+      "special": 30,
+      "specialLoc": "Mouse Shop, Eli & Dylan",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/13883"
+    },
+    "growth": {
+      "initial": 12,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 200,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false
+    }
+  },
+  "sanguineheart": {
+    "name": "Sanguine Heart",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/13883",
+    "img": "sanguineheart.png",
+    "mod": "elidylan",
+    "seeds": {
+      "sell": 40,
+      "pierre": 0,
+      "joja": 0,
+      "special": 40,
+      "specialLoc": "Mouse Shop, Eli & Dylan",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/13883"
+    },
+    "growth": {
+      "initial": 10,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 250,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
+  },
+  "beholderfruit": {
+    "name": "Beholder Fruit",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/13883",
+    "img": "beholderfruit.png",
+    "mod": "elidylan",
+    "seeds": {
+      "sell": 50,
+      "pierre": 0,
+      "joja": 0,
+      "special": 50,
+      "specialLoc": "Mouse Shop, Eli & Dylan",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/13883"
+    },
+    "growth": {
+      "initial": 13,
+      "regrow": 4
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 100,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
+  },
+  "dragoneye": {
+    "name": "Dragon Eye",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/13883",
+    "img": "dragoneye.png",
+    "mod": "elidylan",
+    "seeds": {
+      "sell": 50,
+      "pierre": 0,
+      "joja": 0,
+      "special": 50,
+      "specialLoc": "Mouse Shop, Eli & Dylan",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/13883"
+    },
+    "growth": {
+      "initial": 13,
+      "regrow": 4
+    },
+    "produce": {
+      "extra": 1,
+      "extraPerc": 0.5,
+      "price": 100,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
+  },
+  "crystallinelily": {
+    "name": "Crystalline Lily",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/13883",
+    "img": "crystallinelily.png",
+    "mod": "elidylan",
+    "seeds": {
+      "sell": 60,
+      "pierre": 0,
+      "joja": 0,
+      "special": 60,
+      "specialLoc": "Mouse Shop, Eli & Dylan",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/13883"
+    },
+    "growth": {
+      "initial": 14,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 180
+    }
+  },
+  "pixiebloom": {
+    "name": "Pixie Bloom",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/13883",
+    "img": "pixiebloom.png",
+    "mod": "elidylan",
+    "seeds": {
+      "sell": 60,
+      "pierre": 0,
+      "joja": 0,
+      "special": 60,
+      "specialLoc": "Mouse Shop, Eli & Dylan",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/13883"
+    },
+    "growth": {
+      "initial": 14,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 2,
+      "extraPerc": 0.5,
+      "price": 90,
+      "extraPerLevel": 0.2
+    }
+  },
+  "bluffshroom": {
+    "name": "Bluffshroom",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/13883",
+    "img": "bluffshroom.png",
+    "mod": "elidylan",
+    "seeds": {
+      "sell": 50,
+      "pierre": 0,
+      "joja": 0,
+      "special": 50,
+      "specialLoc": "Mouse Shop, Eli & Dylan",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/13883"
+    },
+    "growth": {
+      "initial": 8,
+      "regrow": 4
+    },
+    "produce": {
+      "extra": 2,
+      "extraPerc": 0.5,
+      "price": 75,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false,
       "extraPerLevel": 0.2
     }
   }

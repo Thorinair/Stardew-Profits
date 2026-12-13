@@ -682,6 +682,7 @@ function perDay(value) {
 
 /*
  * Performs filtering on a season's crop list, saving the new list to the cropList array.
+ * Crops of disabled mods are left out.
  */
 function fetchCrops() {
 	cropList = [];
@@ -689,11 +690,20 @@ function fetchCrops() {
 	var season = seasons[options.season];
 
 	for (var i = 0; i < season.crops.length; i++) {
-	    if ((options.seeds.pierre && season.crops[i].seeds.pierre != 0) ||
-	    	(options.seeds.joja && season.crops[i].seeds.joja != 0) ||
-    	    (options.seeds.special && season.crops[i].seeds.specialLoc != "")) {
-	    	cropList.push(JSON.parse(JSON.stringify(season.crops[i])));
-	    	cropList[cropList.length - 1].id = i;
+		if (season.crops[i].mod && !options.mods[season.crops[i].mod])
+			continue;
+
+		var crop = JSON.parse(JSON.stringify(season.crops[i]));
+
+		// Stardew Valley Expanded changes what JojaMart charges for seeds.
+		if (options.mods.sve && crop.seeds.jojaSve)
+			crop.seeds.joja = crop.seeds.jojaSve;
+
+		if ((options.seeds.pierre && crop.seeds.pierre != 0) ||
+			(options.seeds.joja && crop.seeds.joja != 0) ||
+			(options.seeds.special && crop.seeds.specialLoc != "")) {
+			crop.id = i;
+			cropList.push(crop);
 		}
 	}
 }
@@ -1797,6 +1807,10 @@ function updateData() {
 	options.seeds.joja = document.getElementById('check_seedsJoja').checked;
 	options.seeds.special = document.getElementById('check_seedsSpecial').checked;
 
+	mods.forEach(function(mod) {
+		options.mods[mod.key] = document.getElementById('check_mod_' + mod.key).checked;
+	});
+
 	options.buySeed = document.getElementById('check_buySeed').checked;
 
     options.replant = document.getElementById('check_replant').checked;
@@ -1915,9 +1929,39 @@ function updateData() {
 }
 
 /*
+ * Adds a checkbox to the options for every supported mod.
+ */
+function createModToggles() {
+	var toggles = d3.select("#mod_toggles").selectAll("label")
+		.data(mods)
+		.enter()
+		.append("label");
+
+	toggles.append("input")
+		.attr("type", "checkbox")
+		.attr("id", function(d) { return "check_mod_" + d.key; })
+		.property("checked", function(d) { return options.mods[d.key]; })
+		.on("change", rebuild);
+	toggles.append("span")
+		.text(function(d) { return d.name; });
+}
+
+/*
+ * Turns all mods on or off at once.
+ * @param enabled Whether the mods should be on.
+ */
+function setAllMods(enabled) {
+	mods.forEach(function(mod) {
+		document.getElementById('check_mod_' + mod.key).checked = enabled;
+	});
+	rebuild();
+}
+
+/*
  * Called once on startup to draw the UI.
  */
 function initial() {
+	createModToggles();
 	optionsLoad();
 	updateData();
 	renderGraph();
@@ -2010,6 +2054,13 @@ function optionsLoad() {
 
 	options.seeds.special = validBoolean(options.seeds.special);
 	document.getElementById('check_seedsSpecial').checked = options.seeds.special;
+
+	// Links saved before mods could be toggled don't list them, so those mods stay enabled.
+	options.mods = options.mods || {};
+	mods.forEach(function(mod) {
+		options.mods[mod.key] = options.mods[mod.key] === undefined || validBoolean(options.mods[mod.key]);
+		document.getElementById('check_mod_' + mod.key).checked = options.mods[mod.key];
+	});
 
 	options.buySeed = validBoolean(options.buySeed);
 	document.getElementById('check_buySeed').checked = options.buySeed;
