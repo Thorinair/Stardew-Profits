@@ -1320,7 +1320,7 @@ var crops = {
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/6626"
     },
     "growth": {
-      "initial": 10,
+      "initial": 11,
       "regrow": 6
     },
     "produce": {
@@ -2257,13 +2257,13 @@ var crops = {
       "sell": 125,
       "pierre": 0,
       "joja": 0,
-      "special": 0,
-      "specialLoc": "Aideen Quest Reward - East Scarp",
+      "special": 200,
+      "specialLoc": "Aideen's Flower Shop",
       "specialUrl": "https://eastscarp.fandom.com/wiki/Bird_of_Paradise_Flower"
     },
     "growth": {
       "initial": 12,
-      "regrow": 4
+      "regrow": 8
     },
     "produce": {
       "extra": 0,
@@ -2279,13 +2279,13 @@ var crops = {
       "sell": 125,
       "pierre": 0,
       "joja": 0,
-      "special": 0,
-      "specialLoc": "Gift from Eyvinder",
-      "specialUrl": ""
+      "special": 200,
+      "specialLoc": "Aideen's Flower Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
     },
     "growth": {
       "initial": 14,
-      "regrow": 4
+      "regrow": 14
     },
     "produce": {
       "extra": 0,
@@ -2302,8 +2302,8 @@ var crops = {
       "pierre": 0,
       "joja": 0,
       "special": 0,
-      "specialLoc": "East Scarp - Unknown",
-      "specialUrl": ""
+      "specialLoc": "Gift from Leximonster",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
     },
     "growth": {
       "initial": 28,
@@ -2323,13 +2323,13 @@ var crops = {
       "sell": 125,
       "pierre": 0,
       "joja": 0,
-      "special": 0,
-      "specialLoc": "Gift from Eyvinder",
-      "specialUrl": ""
+      "special": 200,
+      "specialLoc": "Aideen's Flower Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
     },
     "growth": {
       "initial": 10,
-      "regrow": 3
+      "regrow": 13
     },
     "produce": {
       "extra": 0,
@@ -2547,7 +2547,7 @@ var crops = {
       "sell": 80,
       "pierre": 0,
       "joja": 0,
-      "special": 0,
+      "special": 50,
       "specialLoc": "Moonberry Shop (1 Moonberry)",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/11111"
     },
@@ -2586,9 +2586,504 @@ var crops = {
       "price": 750,
       "jarType": "Jelly",
       "kegType": "Wine",
-      "extraPerLevel": 0.2,
       "ages": true,
-      "dehydratorType": "Dried Fruit"
+      "dehydratorType": "Dried Fruit",
+      "extraPerLevel": 0.2
+    }
+  },
+  "sve_cucumber": {
+    "name": "SVE Cucumber",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/3753",
+    "img": "sve_cucumber.png",
+    "seeds": {
+      "sell": 75,
+      "pierre": 75,
+      "joja": 135,
+      "special": 0,
+      "specialLoc": "",
+      "specialUrl": ""
+    },
+    "growth": {
+      "initial": 12,
+      "regrow": 2
+    },
+    "produce": {
+      "extra": 2,
+      "extraPerc": 0.88,
+      "price": 35,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false
+    }
+  },
+  "sve_butternutsquash": {
+    "name": "SVE Butternut Squash",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/3753",
+    "img": "sve_butternutsquash.png",
+    "seeds": {
+      "sell": 30,
+      "pierre": 30,
+      "joja": 54,
+      "special": 0,
+      "specialLoc": "",
+      "specialUrl": ""
+    },
+    "growth": {
+      "initial": 12,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 200,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false
+    }
+  },
+  "sve_sweetpotato": {
+    "name": "SVE Sweet Potato",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/3753",
+    "img": "sve_sweetpotato.png",
+    "seeds": {
+      "sell": 45,
+      "pierre": 45,
+      "joja": 81,
+      "special": 0,
+      "specialLoc": "",
+      "specialUrl": ""
+    },
+    "growth": {
+      "initial": 12,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 280,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false
+    }
+  },
+  "goldcarrot": {
+    "name": "Gold Carrot",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/3753",
+    "img": "goldcarrot.png",
+    "seeds": {
+      "sell": 300,
+      "pierre": 0,
+      "joja": 0,
+      "special": 750,
+      "specialLoc": "Desert Trader (3 Gold Bars)",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/3753"
+    },
+    "growth": {
+      "initial": 6,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 1000,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false
+    }
+  },
+  "puckerwort": {
+    "name": "Puckerwort",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "puckerwort.png",
+    "seeds": {
+      "sell": 20,
+      "pierre": 0,
+      "joja": 0,
+      "special": 40,
+      "specialLoc": "Jessie's Seed Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 5,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 50,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false,
+      "extraPerLevel": 0.1
+    }
+  },
+  "bitebackmelon": {
+    "name": "Biteback Melon",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "bitebackmelon.png",
+    "seeds": {
+      "sell": 70,
+      "pierre": 0,
+      "joja": 0,
+      "special": 140,
+      "specialLoc": "Jessie's Seed Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 9,
+      "regrow": 3
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 120,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit",
+      "extraPerLevel": 0.1
+    }
+  },
+  "cuccaroot": {
+    "name": "Cuccaroot",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "cuccaroot.png",
+    "seeds": {
+      "sell": 30,
+      "pierre": 0,
+      "joja": 0,
+      "special": 60,
+      "specialLoc": "Jessie's Seed Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 8,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 75,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false,
+      "extraPerLevel": 0.1
+    }
+  },
+  "frostberry": {
+    "name": "Frost Berry",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "frostberry.png",
+    "seeds": {
+      "sell": 75,
+      "pierre": 0,
+      "joja": 0,
+      "special": 150,
+      "specialLoc": "Jessie's Seed Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 7,
+      "regrow": 4
+    },
+    "produce": {
+      "extra": 2,
+      "extraPerc": 1,
+      "price": 50,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit",
+      "extraPerLevel": 0.1
+    }
+  },
+  "buttertuff": {
+    "name": "ButterTuff",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "buttertuff.png",
+    "seeds": {
+      "sell": 40,
+      "pierre": 0,
+      "joja": 0,
+      "special": 80,
+      "specialLoc": "Jessie's Seed Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 6,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 75,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false,
+      "extraPerLevel": 0.2
+    }
+  },
+  "fairycap": {
+    "name": "Fairy Cap",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "fairycap.png",
+    "seeds": {
+      "sell": 60,
+      "pierre": 0,
+      "joja": 0,
+      "special": 120,
+      "specialLoc": "Jessie's Seed Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 8,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 90,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit",
+      "extraPerLevel": 0.2
+    }
+  },
+  "paneeki": {
+    "name": "Paneeki",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "paneeki.png",
+    "seeds": {
+      "sell": 100,
+      "pierre": 0,
+      "joja": 0,
+      "special": 200,
+      "specialLoc": "Jessie's Seed Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 7,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 170,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false,
+      "extraPerLevel": 0.2
+    }
+  },
+  "zinfazu": {
+    "name": "Zinfazu",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "zinfazu.png",
+    "seeds": {
+      "sell": 200,
+      "pierre": 0,
+      "joja": 0,
+      "special": 400,
+      "specialLoc": "Jessie's Seed Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 10,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 400,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit",
+      "extraPerLevel": 0.1
+    }
+  },
+  "yohofruit": {
+    "name": "Yoho Fruit",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "yohofruit.png",
+    "seeds": {
+      "sell": 20,
+      "pierre": 0,
+      "joja": 0,
+      "special": 40,
+      "specialLoc": "Jessie's Seed Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 5,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 45,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit",
+      "extraPerLevel": 0.2
+    }
+  },
+  "deepcavefruit": {
+    "name": "Deep Cave Fruit",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "deepcavefruit.png",
+    "seeds": {
+      "sell": 100,
+      "pierre": 0,
+      "joja": 0,
+      "special": 200,
+      "specialLoc": "Jessie's Seed Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 15,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 175,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit",
+      "extraPerLevel": 0.2
+    }
+  },
+  "firepepper": {
+    "name": "Fire Pepper",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "firepepper.png",
+    "seeds": {
+      "sell": 175,
+      "pierre": 0,
+      "joja": 0,
+      "special": 350,
+      "specialLoc": "Jessie's Seed Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 10,
+      "regrow": 7
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 175,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false,
+      "extraPerLevel": 0.2
+    }
+  },
+  "chocofruit": {
+    "name": "Chocofruit",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "chocofruit.png",
+    "seeds": {
+      "sell": 50,
+      "pierre": 0,
+      "joja": 0,
+      "special": 100,
+      "specialLoc": "Jessie's Seed Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 6,
+      "regrow": 4
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 70,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit",
+      "extraPerLevel": 0.2
+    }
+  },
+  "caveflower": {
+    "name": "Cave Flower",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "caveflower.png",
+    "seeds": {
+      "sell": 80,
+      "pierre": 0,
+      "joja": 0,
+      "special": 50,
+      "specialLoc": "Aideen's Flower Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 11,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 150,
+      "extraPerLevel": 0.2
+    }
+  },
+  "giggleficusroot": {
+    "name": "Giggle Ficus Root",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "giggleficusroot.png",
+    "seeds": {
+      "sell": 80,
+      "pierre": 0,
+      "joja": 0,
+      "special": 0,
+      "specialLoc": "Artifact Spots in East Scarp",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 8,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 175,
+      "jarType": "Pickles",
+      "kegType": "Juice",
+      "ages": false,
+      "extraPerLevel": 0.2
+    }
+  },
+  "buttonberry": {
+    "name": "Buttonberry",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
+    "img": "buttonberry.png",
+    "seeds": {
+      "sell": 60,
+      "pierre": 0,
+      "joja": 0,
+      "special": 0,
+      "specialLoc": "Source unknown",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/5787"
+    },
+    "growth": {
+      "initial": 8,
+      "regrow": 3
+    },
+    "produce": {
+      "extra": 2,
+      "extraPerc": 0.56,
+      "price": 50,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit",
+      "extraPerLevel": 0.2
     }
   }
 };

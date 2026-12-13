@@ -5,9 +5,9 @@ Stardew Profits is a calculation and graphing tool designed to help the players 
 
 Mod | Version the crop data comes from
 --- | ---
-[Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753) | 1.14.26
-[East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787) | 2.4.0
-[Lunna - Astray in Stardew Valley](https://www.nexusmods.com/stardewvalley/mods/6626) | 3.4.12
+[Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753) | 1.15.11
+[East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787) | 3.0.9
+[Lunna - Astray in Stardew Valley](https://www.nexusmods.com/stardewvalley/mods/6626) | 3.4.14
 [Sunberry Village](https://www.nexusmods.com/stardewvalley/mods/11111) | 1.1.2
 [Plentiful Harvest](https://www.nexusmods.com/stardewvalley/mods/9949) | 1.3.1
 [Love of Cooking](https://www.nexusmods.com/stardewvalley/mods/6830) | Stardew 1.5 release

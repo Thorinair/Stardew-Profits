@@ -125,7 +125,15 @@ var seasons = [
 			crops.coffeeblossom,
 			crops.hyacinth,
 			crops.speedwell,
-			crops.goldensunberry
+			crops.goldensunberry,
+			crops.sve_cucumber,
+			crops.goldcarrot,
+			crops.birdofparadise,
+			crops.bitebackmelon,
+			crops.buttertuff,
+			crops.yohofruit,
+			crops.deepcavefruit,
+			crops.firepepper
 		]
 	},
 	{
@@ -172,7 +180,15 @@ var seasons = [
 			crops.azurechrysanthemum,
 			crops.callalilies,
 			crops.sunberries,
-			crops.goldensunberry
+			crops.goldensunberry,
+			crops.sve_butternutsquash,
+			crops.goldcarrot,
+			crops.puckerwort,
+			crops.buttertuff,
+			crops.zinfazu,
+			crops.yohofruit,
+			crops.deepcavefruit,
+			crops.buttonberry
 		]
 	},
 	{
@@ -208,13 +224,21 @@ var seasons = [
 			crops.moonflower,
 			crops.azurechrysanthemum,
 			crops.peanut,
-			crops.serruria,
 			crops.loc_carrot,
 			crops.huckleberry,
 			crops.royalanemone,
 			crops.wildmustard,
 			crops.lunarbean,
-			crops.goldensunberry
+			crops.goldensunberry,
+			crops.sve_sweetpotato,
+			crops.goldcarrot,
+			crops.cuccaroot,
+			crops.fairycap,
+			crops.paneeki,
+			crops.deepcavefruit,
+			crops.chocofruit,
+			crops.caveflower,
+			crops.giggleficusroot
 		]
 	},
 	{
@@ -232,7 +256,14 @@ var seasons = [
 			crops.parsley,
 			crops.elderberry,
 			crops.cyclamen,
-			crops.lunarbean
+			crops.lunarbean,
+			crops.serruria,
+			crops.frostberry,
+			crops.paneeki,
+			crops.deepcavefruit,
+			crops.chocofruit,
+			crops.caveflower,
+			crops.giggleficusroot
 		]
 	},
 	{
@@ -338,7 +369,26 @@ var seasons = [
 			crops.wildmustard,
 			crops.cyclamen,
 			crops.lunarbean,
-			crops.goldensunberry
+			crops.goldensunberry,
+			crops.sve_cucumber,
+			crops.sve_butternutsquash,
+			crops.sve_sweetpotato,
+			crops.goldcarrot,
+			crops.puckerwort,
+			crops.bitebackmelon,
+			crops.cuccaroot,
+			crops.frostberry,
+			crops.buttertuff,
+			crops.fairycap,
+			crops.paneeki,
+			crops.zinfazu,
+			crops.yohofruit,
+			crops.deepcavefruit,
+			crops.firepepper,
+			crops.chocofruit,
+			crops.caveflower,
+			crops.giggleficusroot,
+			crops.buttonberry
 		]
 	}
 ];

@@ -1,7 +1,8 @@
 // Prepare variables.
 var cropList;
 
-var svgWidth = 2080;
+// 20px per crop in the longest list, plus margins that keep the first bar clear of the axis.
+var svgWidth = 80 + 20 * seasons[4].crops.length;
 var svgMinWidth = 300;
 var svgHeight = 480;
 
