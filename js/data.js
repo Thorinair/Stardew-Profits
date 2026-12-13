@@ -119,7 +119,13 @@ var seasons = [
 			crops.jojaberry,
 			crops.serruria,
 			crops.moonflower,
-			crops.azurechrysanthemum
+			crops.azurechrysanthemum,
+			crops.slimeberry,
+			crops.arfaj,
+			crops.coffeeblossom,
+			crops.hyacinth,
+			crops.speedwell,
+			crops.goldensunberry
 		]
 	},
 	{
@@ -155,7 +161,6 @@ var seasons = [
 			crops.dragonfruit,
 			crops.ph_onion,
 			crops.cabbage,
-			crops.loc_carrot,
 			crops.monsterfruit,
 			crops.ancientfiber,
 			crops.jojaveggie,
@@ -164,7 +169,10 @@ var seasons = [
 			crops.birdofparadise,
 			crops.serruria,
 			crops.moonflower,
-			crops.azurechrysanthemum
+			crops.azurechrysanthemum,
+			crops.callalilies,
+			crops.sunberries,
+			crops.goldensunberry
 		]
 	},
 	{
@@ -191,7 +199,6 @@ var seasons = [
 			crops.broccoli,
 			crops.ghostcabbage,
 			crops.butternutsquash,
-			crops.parsley,
 			crops.quince,
 			crops.soy,
 			crops.sweetpotato,
@@ -199,7 +206,15 @@ var seasons = [
 			crops.jojaveggie,
 			crops.jojaberry,
 			crops.moonflower,
-			crops.azurechrysanthemum
+			crops.azurechrysanthemum,
+			crops.peanut,
+			crops.serruria,
+			crops.loc_carrot,
+			crops.huckleberry,
+			crops.royalanemone,
+			crops.wildmustard,
+			crops.lunarbean,
+			crops.goldensunberry
 		]
 	},
 	{
@@ -211,11 +226,13 @@ var seasons = [
 			crops.ph_broccoli,
 			crops.chard,
 			crops.lettuce,
-			crops.peanut,
 			crops.silvergourd,
 			crops.voidroot,
-			crops.serruria,
-			crops.moonflower
+			crops.moonflower,
+			crops.parsley,
+			crops.elderberry,
+			crops.cyclamen,
+			crops.lunarbean
 		]
 	},
 	{
@@ -307,7 +324,21 @@ var seasons = [
 			crops.loc_onion,
 			crops.serruria,
 			crops.moonflower,
-			crops.azurechrysanthemum
+			crops.azurechrysanthemum,
+			crops.elderberry,
+			crops.huckleberry,
+			crops.slimeberry,
+			crops.arfaj,
+			crops.coffeeblossom,
+			crops.hyacinth,
+			crops.speedwell,
+			crops.callalilies,
+			crops.sunberries,
+			crops.royalanemone,
+			crops.wildmustard,
+			crops.cyclamen,
+			crops.lunarbean,
+			crops.goldensunberry
 		]
 	}
 ];

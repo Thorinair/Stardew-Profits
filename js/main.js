@@ -698,6 +698,22 @@ function fetchCrops() {
 }
 
 /*
+ * Some mod crops can yield more per harvest as Farming level rises: every whole step of
+ * (level * extraPerLevel) raises the maximum harvest by 1, so the average rises by half.
+ * @param crop The crop object, containing all the crop data. Its extra produce is updated.
+ */
+function applyLevelYield(crop) {
+	var bonus = Math.floor((options.level + options.foodLevel) * (crop.produce.extraPerLevel || 0) + 1e-9) / 2;
+	if (bonus <= 0)
+		return;
+
+	// Keep extraPerc at or below 0.9, since the prediction model caps the chance there.
+	var average = crop.produce.extra * crop.produce.extraPerc + bonus;
+	crop.produce.extra = Math.ceil(average / 0.9);
+	crop.produce.extraPerc = Math.round(average / crop.produce.extra * 100) / 100;
+}
+
+/*
  * Calculates all profits and losses for all crops in the cropList array.
  */
 function valueCrops() {
@@ -706,6 +722,7 @@ function valueCrops() {
             cropList[i].produce.extra += 1;
             cropList[i].produce.extraPerc += 0.2;
         }
+		applyLevelYield(cropList[i]);
 		cropList[i].planted = planted(cropList[i]);
 		cropList[i].harvests = harvests(cropList[i].id);
 		cropList[i].seedLoss = seedLoss(cropList[i]);

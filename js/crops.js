@@ -1236,6 +1236,7 @@ var crops = {
     "url": "https://www.nexusmods.com/stardewvalley/mods/6626",
     "img": "paleberry.png",
     "seeds": {
+      "sell": 110,
       "pierre": 0,
       "joja": 0,
       "special": 110,
@@ -1247,18 +1248,21 @@ var crops = {
       "regrow": 6
     },
     "produce": {
-      "extra": 0,
-      "extraPerc": 0.3,
+      "extra": 3,
+      "extraPerc": 0.81,
       "price": 100,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "eggroot": {
     "name": "Eggroot",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6626",
     "img": "eggroot.png",
     "seeds": {
+      "sell": 180,
       "pierre": 0,
       "joja": 0,
       "special": 180,
@@ -1274,14 +1278,16 @@ var crops = {
       "extraPerc": 0,
       "price": 255,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "sourpotato": {
     "name": "Sour Potato",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6626",
     "img": "sourpotato.png",
     "seeds": {
+      "sell": 70,
       "pierre": 0,
       "joja": 0,
       "special": 70,
@@ -1293,18 +1299,20 @@ var crops = {
       "regrow": 0
     },
     "produce": {
-      "extra": 1,
-      "extraPerc": 0.6,
+      "extra": 2,
+      "extraPerc": 0.75,
       "price": 70,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "thornpepper": {
     "name": "Thorn Pepper",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6626",
     "img": "thornpepper.png",
     "seeds": {
+      "sell": 100,
       "pierre": 0,
       "joja": 0,
       "special": 100,
@@ -1316,18 +1324,21 @@ var crops = {
       "regrow": 6
     },
     "produce": {
-      "extra": 1,
-      "extraPerc": 0.5,
+      "extra": 2,
+      "extraPerc": 0.75,
       "price": 50,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "ghostcabbage": {
     "name": "Ghost Cabbage",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6626",
     "img": "ghostcabbage.png",
     "seeds": {
+      "sell": 100,
       "pierre": 0,
       "joja": 0,
       "special": 100,
@@ -1339,18 +1350,20 @@ var crops = {
       "regrow": 0
     },
     "produce": {
-      "extra": 0,
-      "extraPerc": 0.3,
+      "extra": 1,
+      "extraPerc": 0.43,
       "price": 200,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "asparagus": {
     "name": "Asparagus",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "asparagus.png",
     "seeds": {
+      "sell": 45,
       "pierre": 0,
       "joja": 0,
       "special": 45,
@@ -1366,17 +1379,19 @@ var crops = {
       "extraPerc": 0,
       "price": 60,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "basil": {
     "name": "Basil",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "basil.png",
     "seeds": {
+      "sell": 5,
       "pierre": 0,
       "joja": 0,
-      "special": 7,
+      "special": 5,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1389,17 +1404,19 @@ var crops = {
       "extraPerc": 0,
       "price": 12,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "bellpepper": {
     "name": "Bell Pepper",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "bellpepper.png",
     "seeds": {
+      "sell": 45,
       "pierre": 0,
       "joja": 0,
-      "special": 67,
+      "special": 45,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1412,17 +1429,19 @@ var crops = {
       "extraPerc": 0,
       "price": 100,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "ph_broccoli": {
     "name": "PH Broccoli",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "ph_broccoli.png",
     "seeds": {
+      "sell": 70,
       "pierre": 0,
       "joja": 0,
-      "special": 105,
+      "special": 70,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1435,17 +1454,19 @@ var crops = {
       "extraPerc": 0,
       "price": 170,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "butternutsquash": {
     "name": "Butternut Squash",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "butternutsquash.png",
     "seeds": {
+      "sell": 90,
       "pierre": 0,
       "joja": 0,
-      "special": 45,
+      "special": 90,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1458,14 +1479,16 @@ var crops = {
       "extraPerc": 0,
       "price": 180,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "ph_carrot": {
     "name": "PH Carrot",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "ph_carrot.png",
     "seeds": {
+      "sell": 25,
       "pierre": 0,
       "joja": 0,
       "special": 25,
@@ -1481,17 +1504,19 @@ var crops = {
       "extraPerc": 0,
       "price": 40,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "chard": {
     "name": "Chard",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "chard.png",
     "seeds": {
+      "sell": 70,
       "pierre": 0,
       "joja": 0,
-      "special": 105,
+      "special": 70,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1504,17 +1529,19 @@ var crops = {
       "extraPerc": 0,
       "price": 156,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "cucumber": {
     "name": "Cucumber",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "cucumber.png",
     "seeds": {
+      "sell": 90,
       "pierre": 0,
       "joja": 0,
-      "special": 135,
+      "special": 90,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1527,14 +1554,16 @@ var crops = {
       "extraPerc": 0,
       "price": 32,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "currant": {
     "name": "Currant",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "currant.png",
     "seeds": {
+      "sell": 45,
       "pierre": 0,
       "joja": 0,
       "special": 45,
@@ -1550,17 +1579,20 @@ var crops = {
       "extraPerc": 0,
       "price": 18,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "dragonfruit": {
     "name": "Dragon Fruit",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "dragonfruit.png",
     "seeds": {
+      "sell": 200,
       "pierre": 0,
       "joja": 0,
-      "special": 300,
+      "special": 200,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1569,21 +1601,25 @@ var crops = {
       "regrow": 6
     },
     "produce": {
-      "extra": 6,
-      "extraPerc": 0.05,
+      "extra": 4,
+      "extraPerc": 0.89,
       "price": 110,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "extraPerLevel": 0.2,
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "elderberry": {
     "name": "Elderberry",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "elderberry.png",
     "seeds": {
+      "sell": 35,
       "pierre": 0,
       "joja": 0,
-      "special": 52,
+      "special": 35,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1596,14 +1632,17 @@ var crops = {
       "extraPerc": 0,
       "price": 25,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "fieldpea": {
     "name": "Field Pea",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "fieldpea.png",
     "seeds": {
+      "sell": 50,
       "pierre": 0,
       "joja": 0,
       "special": 50,
@@ -1615,21 +1654,24 @@ var crops = {
       "regrow": 4
     },
     "produce": {
-      "extra": 3,
-      "extraPerc": 0.3,
+      "extra": 2,
+      "extraPerc": 0.71,
       "price": 20,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "extraPerLevel": 0.2,
+      "ages": false
+    }
   },
   "huckleberry": {
     "name": "Huckleberry",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "huckleberry.png",
     "seeds": {
+      "sell": 150,
       "pierre": 0,
       "joja": 0,
-      "special": 225,
+      "special": 150,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1638,18 +1680,22 @@ var crops = {
       "regrow": 3
     },
     "produce": {
-      "extra": 6,
-      "extraPerc": 0.1,
+      "extra": 4,
+      "extraPerc": 0.78,
       "price": 70,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "extraPerLevel": 0.2,
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "lentil": {
     "name": "Lentil",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "lentil.png",
     "seeds": {
+      "sell": 34,
       "pierre": 0,
       "joja": 0,
       "special": 34,
@@ -1665,17 +1711,19 @@ var crops = {
       "extraPerc": 0,
       "price": 48,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "lettuce": {
     "name": "Lettuce",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "lettuce.png",
     "seeds": {
+      "sell": 80,
       "pierre": 0,
       "joja": 0,
-      "special": 120,
+      "special": 80,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1688,17 +1736,19 @@ var crops = {
       "extraPerc": 0,
       "price": 180,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "ph_onion": {
     "name": "PH Onion",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "ph_onion.png",
     "seeds": {
+      "sell": 40,
       "pierre": 0,
       "joja": 0,
-      "special": 60,
+      "special": 40,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1711,17 +1761,19 @@ var crops = {
       "extraPerc": 0,
       "price": 56,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "parsley": {
     "name": "Parsley",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "parsley.png",
     "seeds": {
+      "sell": 8,
       "pierre": 0,
       "joja": 0,
-      "special": 12,
+      "special": 8,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1734,17 +1786,19 @@ var crops = {
       "extraPerc": 0,
       "price": 16,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "peanut": {
-    "name": "peanut",
+    "name": "Peanut",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "peanut.png",
     "seeds": {
+      "sell": 75,
       "pierre": 0,
       "joja": 0,
-      "special": 112,
+      "special": 75,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1753,19 +1807,21 @@ var crops = {
       "regrow": 0
     },
     "produce": {
-      "extra": 5,
-      "extraPerc": 0.1,
+      "extra": 3,
+      "extraPerc": 0.7,
       "price": 50,
-    },
+      "extraPerLevel": 0.2
+    }
   },
   "quince": {
     "name": "Quince",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "quince.png",
     "seeds": {
+      "sell": 80,
       "pierre": 0,
       "joja": 0,
-      "special": 120,
+      "special": 80,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1774,18 +1830,22 @@ var crops = {
       "regrow": 3
     },
     "produce": {
-      "extra": 3,
-      "extraPerc": 0.2,
+      "extra": 2,
+      "extraPerc": 0.63,
       "price": 52,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "extraPerLevel": 0.2,
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "raspberry": {
     "name": "Raspberry",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "raspberry.png",
     "seeds": {
+      "sell": 40,
       "pierre": 0,
       "joja": 0,
       "special": 40,
@@ -1797,21 +1857,25 @@ var crops = {
       "regrow": 3
     },
     "produce": {
-      "extra": 5,
-      "extraPerc": 0.5,
+      "extra": 4,
+      "extraPerc": 0.75,
       "price": 15,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "extraPerLevel": 0.2,
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "silvergourd": {
     "name": "Silver Gourd",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "silvergourd.png",
     "seeds": {
+      "sell": 92,
       "pierre": 0,
       "joja": 0,
-      "special": 138,
+      "special": 92,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1824,17 +1888,19 @@ var crops = {
       "extraPerc": 0,
       "price": 193,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "soy": {
     "name": "Soy",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
-    "img": "quince.png",
+    "img": "soy.png",
     "seeds": {
+      "sell": 64,
       "pierre": 0,
       "joja": 0,
-      "special": 96,
+      "special": 64,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1843,21 +1909,24 @@ var crops = {
       "regrow": 2
     },
     "produce": {
-      "extra": 3,
-      "extraPerc": 0.2,
+      "extra": 2,
+      "extraPerc": 0.63,
       "price": 32,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "extraPerLevel": 0.2,
+      "ages": false
+    }
   },
   "sweetpotato": {
     "name": "Sweet Potato",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "sweetpotato.png",
     "seeds": {
+      "sell": 20,
       "pierre": 0,
       "joja": 0,
-      "special": 120,
+      "special": 20,
       "specialLoc": "PH Stand",
       "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/9949"
     },
@@ -1866,18 +1935,21 @@ var crops = {
       "regrow": 0
     },
     "produce": {
-      "extra": 3,
-      "extraPerc": 0.3,
+      "extra": 2,
+      "extraPerc": 0.71,
       "price": 44,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "extraPerLevel": 0.2,
+      "ages": false
+    }
   },
   "watermelon": {
     "name": "Watermelon",
     "url": "https://www.nexusmods.com/stardewvalley/mods/9949",
     "img": "watermelon.png",
     "seeds": {
+      "sell": 95,
       "pierre": 0,
       "joja": 0,
       "special": 95,
@@ -1893,14 +1965,17 @@ var crops = {
       "extraPerc": 0,
       "price": 135,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "loc_carrot": {
     "name": "LoC Carrot",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6830",
     "img": "loc_carrot.png",
     "seeds": {
+      "sell": 25,
       "pierre": 0,
       "joja": 0,
       "special": 25,
@@ -1916,14 +1991,16 @@ var crops = {
       "extraPerc": 0,
       "price": 40,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "loc_onion": {
     "name": "LoC Onion",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6830",
     "img": "loc_onion.png",
     "seeds": {
+      "sell": 45,
       "pierre": 0,
       "joja": 0,
       "special": 45,
@@ -1939,14 +2016,16 @@ var crops = {
       "extraPerc": 0,
       "price": 50,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "cabbage": {
     "name": "Cabbage",
     "url": "https://www.nexusmods.com/stardewvalley/mods/6830",
     "img": "cabbage.png",
     "seeds": {
+      "sell": 80,
       "pierre": 0,
       "joja": 0,
       "special": 80,
@@ -1962,17 +2041,19 @@ var crops = {
       "extraPerc": 0,
       "price": 145,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "voidroot": {
     "name": "Void Root",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Void_Root",
     "img": "voidroot.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
-      "special": 1,
+      "special": 0,
       "specialLoc": "Monster Drop",
       "specialUrl": ""
     },
@@ -1985,17 +2066,19 @@ var crops = {
       "extraPerc": 0,
       "price": 235,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "monstermushroom": {
     "name": "Monster Mushroom",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Monster_Mushroom",
     "img": "monstermushroom.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
-      "special": 1,
+      "special": 0,
       "specialLoc": "Monster Drop",
       "specialUrl": ""
     },
@@ -2008,17 +2091,19 @@ var crops = {
       "extraPerc": 0,
       "price": 850,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "monsterfruit": {
     "name": "Monster Fruit",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Monster_Fruit",
     "img": "monsterfruit.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
-      "special": 1,
+      "special": 0,
       "specialLoc": "Monster Drop",
       "specialUrl": ""
     },
@@ -2031,17 +2116,20 @@ var crops = {
       "extraPerc": 0,
       "price": 1525,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "ancientfiber": {
     "name": "Ancient Fiber",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Ancient_Fiber",
     "img": "ancientfiber.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
-      "special": 1,
+      "special": 0,
       "specialLoc": "Artifact Spots in Secret Woods",
       "specialUrl": ""
     },
@@ -2050,21 +2138,23 @@ var crops = {
       "regrow": 0
     },
     "produce": {
-      "extra": 4,
-      "extraPerc": 0.05,
+      "extra": 2,
+      "extraPerc": 1,
       "price": 145,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "slimeberry": {
     "name": "Slime Berry",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Slime_Berry",
     "img": "slimeberry.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
-      "special": 1,
+      "special": 0,
       "specialLoc": "Monster Drop",
       "specialUrl": ""
     },
@@ -2073,21 +2163,24 @@ var crops = {
       "regrow": 4
     },
     "produce": {
-      "extra": 3,
-      "extraPerc": 0.1,
+      "extra": 2,
+      "extraPerc": 0.56,
       "price": 65,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "salalberry": {
     "name": "Salal Berry",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Salal_Berry",
     "img": "salalberry.png",
     "seeds": {
+      "sell": 0,
       "pierre": 0,
       "joja": 0,
-      "special": 1,
+      "special": 0,
       "specialLoc": "Artifact Spots in Secret Woods",
       "specialUrl": ""
     },
@@ -2096,18 +2189,21 @@ var crops = {
       "regrow": 4
     },
     "produce": {
-      "extra": 4,
-      "extraPerc": 0.03,
+      "extra": 2,
+      "extraPerc": 1,
       "price": 75,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "jojaveggie": {
     "name": "Joja Veggie",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Joja_Veggie",
     "img": "jojaveggie.png",
     "seeds": {
+      "sell": 200,
       "pierre": 0,
       "joja": 0,
       "special": 600,
@@ -2119,18 +2215,20 @@ var crops = {
       "regrow": 0
     },
     "produce": {
-      "extra": 0,
-      "extraPerc": 0,
+      "extra": 1,
+      "extraPerc": 0.11,
       "price": 1140,
       "jarType": "Pickles",
-      "kegType": "Juice"
-    },
+      "kegType": "Juice",
+      "ages": false
+    }
   },
   "jojaberry": {
     "name": "Joja Berry",
     "url": "https://stardew-valley-expanded.fandom.com/wiki/Joja_Berry",
     "img": "jojaberry.png",
     "seeds": {
+      "sell": 1000,
       "pierre": 0,
       "joja": 0,
       "special": 6500,
@@ -2142,18 +2240,21 @@ var crops = {
       "regrow": 4
     },
     "produce": {
-      "extra": 0,
-      "extraPerc": 0,
+      "extra": 1,
+      "extraPerc": 0.18,
       "price": 650,
       "jarType": "Jelly",
-      "kegType": "Wine"
-    },
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   },
   "birdofparadise": {
     "name": "Bird of Paradise",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "birdofparadise.png",
     "seeds": {
+      "sell": 125,
       "pierre": 0,
       "joja": 0,
       "special": 0,
@@ -2167,18 +2268,19 @@ var crops = {
     "produce": {
       "extra": 0,
       "extraPerc": 0,
-      "price": 200,
-    },
+      "price": 200
+    }
   },
   "serruria": {
     "name": "Serruria",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "serruria.png",
     "seeds": {
+      "sell": 125,
       "pierre": 0,
       "joja": 0,
-      "special": 1,
-      "specialLoc": "East Scarp - Unknown",
+      "special": 0,
+      "specialLoc": "Gift from Eyvinder",
       "specialUrl": ""
     },
     "growth": {
@@ -2188,17 +2290,18 @@ var crops = {
     "produce": {
       "extra": 0,
       "extraPerc": 0,
-      "price": 300,
-    },
+      "price": 300
+    }
   },
   "moonflower": {
     "name": "Moonflower",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "moonflower.png",
     "seeds": {
+      "sell": 125,
       "pierre": 0,
       "joja": 0,
-      "special": 1,
+      "special": 0,
       "specialLoc": "East Scarp - Unknown",
       "specialUrl": ""
     },
@@ -2209,28 +2312,283 @@ var crops = {
     "produce": {
       "extra": 0,
       "extraPerc": 0,
-      "price": 2500,
-    },
+      "price": 2500
+    }
   },
   "azurechrysanthemum": {
     "name": "Azure Chrysanthemum",
     "url": "https://www.nexusmods.com/stardewvalley/mods/5787",
     "img": "azurechrysanthemum.png",
     "seeds": {
+      "sell": 125,
       "pierre": 0,
       "joja": 0,
-      "special": 1,
-      "specialLoc": "East Scarp - Unknown",
+      "special": 0,
+      "specialLoc": "Gift from Eyvinder",
       "specialUrl": ""
     },
     "growth": {
-      "initial": 12,
-      "regrow": 4
+      "initial": 10,
+      "regrow": 3
     },
     "produce": {
       "extra": 0,
       "extraPerc": 0,
-      "price": 250,
+      "price": 250
+    }
+  },
+  "arfaj": {
+    "name": "Arfaj",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
+    "img": "arfaj.png",
+    "seeds": {
+      "sell": 50,
+      "pierre": 0,
+      "joja": 0,
+      "special": 50,
+      "specialLoc": "Jumana's Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/11111"
     },
+    "growth": {
+      "initial": 12,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 100
+    }
+  },
+  "coffeeblossom": {
+    "name": "Coffee Blossom",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
+    "img": "coffeeblossom.png",
+    "seeds": {
+      "sell": 20,
+      "pierre": 0,
+      "joja": 0,
+      "special": 20,
+      "specialLoc": "Jumana's Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/11111"
+    },
+    "growth": {
+      "initial": 8,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 100
+    }
+  },
+  "hyacinth": {
+    "name": "Hyacinth",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
+    "img": "hyacinth.png",
+    "seeds": {
+      "sell": 30,
+      "pierre": 0,
+      "joja": 0,
+      "special": 30,
+      "specialLoc": "Jumana's Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/11111"
+    },
+    "growth": {
+      "initial": 9,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 110
+    }
+  },
+  "speedwell": {
+    "name": "Speedwell",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
+    "img": "speedwell.png",
+    "seeds": {
+      "sell": 30,
+      "pierre": 0,
+      "joja": 0,
+      "special": 30,
+      "specialLoc": "Jumana's Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/11111"
+    },
+    "growth": {
+      "initial": 7,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 1,
+      "extraPerc": 0.5,
+      "price": 95
+    }
+  },
+  "callalilies": {
+    "name": "Calla Lilies",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
+    "img": "callalilies.png",
+    "seeds": {
+      "sell": 20,
+      "pierre": 0,
+      "joja": 0,
+      "special": 20,
+      "specialLoc": "Jumana's Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/11111"
+    },
+    "growth": {
+      "initial": 8,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 90
+    }
+  },
+  "sunberries": {
+    "name": "Sunberries",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
+    "img": "sunberries.png",
+    "seeds": {
+      "sell": 60,
+      "pierre": 0,
+      "joja": 0,
+      "special": 110,
+      "specialLoc": "Ari's Market",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/11111"
+    },
+    "growth": {
+      "initial": 10,
+      "regrow": 3
+    },
+    "produce": {
+      "extra": 1,
+      "extraPerc": 1,
+      "price": 110,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
+  },
+  "royalanemone": {
+    "name": "Royal Anemone",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
+    "img": "royalanemone.png",
+    "seeds": {
+      "sell": 40,
+      "pierre": 0,
+      "joja": 0,
+      "special": 40,
+      "specialLoc": "Jumana's Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/11111"
+    },
+    "growth": {
+      "initial": 10,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 80
+    }
+  },
+  "wildmustard": {
+    "name": "Wild Mustard",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
+    "img": "wildmustard.png",
+    "seeds": {
+      "sell": 40,
+      "pierre": 0,
+      "joja": 0,
+      "special": 40,
+      "specialLoc": "Jumana's Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/11111"
+    },
+    "growth": {
+      "initial": 7,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 1,
+      "extraPerc": 0.5,
+      "price": 120
+    }
+  },
+  "cyclamen": {
+    "name": "Cyclamen",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
+    "img": "cyclamen.png",
+    "seeds": {
+      "sell": 30,
+      "pierre": 0,
+      "joja": 0,
+      "special": 30,
+      "specialLoc": "Jumana's Shop",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/11111"
+    },
+    "growth": {
+      "initial": 9,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 150
+    }
+  },
+  "lunarbean": {
+    "name": "Lunar Bean",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
+    "img": "lunarbean.png",
+    "seeds": {
+      "sell": 80,
+      "pierre": 0,
+      "joja": 0,
+      "special": 0,
+      "specialLoc": "Moonberry Shop (1 Moonberry)",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/11111"
+    },
+    "growth": {
+      "initial": 22,
+      "regrow": 0
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 300,
+      "keg": 450,
+      "kegType": "Lunar Bean Juice",
+      "ages": false
+    }
+  },
+  "goldensunberry": {
+    "name": "Golden Sunberry",
+    "url": "https://www.nexusmods.com/stardewvalley/mods/11111",
+    "img": "goldensunberry.png",
+    "seeds": {
+      "sell": 150,
+      "pierre": 0,
+      "joja": 0,
+      "special": 0,
+      "specialLoc": "Seed Maker",
+      "specialUrl": "https://www.nexusmods.com/stardewvalley/mods/11111"
+    },
+    "growth": {
+      "initial": 35,
+      "regrow": 7
+    },
+    "produce": {
+      "extra": 0,
+      "extraPerc": 0,
+      "price": 750,
+      "jarType": "Jelly",
+      "kegType": "Wine",
+      "extraPerLevel": 0.2,
+      "ages": true,
+      "dehydratorType": "Dried Fruit"
+    }
   }
 };

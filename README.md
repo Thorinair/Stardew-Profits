@@ -1,7 +1,16 @@
 # Stardew Profits
 Stardew Profits is a calculation and graphing tool designed to help the players of the popular game "Stardew Valley" to easily calculate and compare their profits from planting different crops under different conditions. 
 
-**Now supports [Plentiful Harvest](https://www.nexusmods.com/stardewvalley/mods/9949),[Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753),[East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787),[Love of Cooking](https://www.nexusmods.com/stardewvalley/mods/6830) and [Lunna Astray](https://www.nexusmods.com/stardewvalley/mods/6626)!**
+**Now supports these mods:**
+
+Mod | Version the crop data comes from
+--- | ---
+[Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753) | 1.14.26
+[East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787) | 2.4.0
+[Lunna - Astray in Stardew Valley](https://www.nexusmods.com/stardewvalley/mods/6626) | 3.4.12
+[Sunberry Village](https://www.nexusmods.com/stardewvalley/mods/11111) | 1.1.2
+[Plentiful Harvest](https://www.nexusmods.com/stardewvalley/mods/9949) | 1.3.1
+[Love of Cooking](https://www.nexusmods.com/stardewvalley/mods/6830) | Stardew 1.5 release
 
 # Usage
 The tool is split up to two sections: graph box and options box. The options box lets the user quickly change the parameters which are then reflected on the graph.
